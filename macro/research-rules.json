@@ -2928,5 +2928,18 @@
       "ML-20261124-07 / Private-credit transmission: distinguish benchmark resets from long- bond yield changes. At the next quarterly disclosure, compare coverage, cash interest, payment-in-kind income, amendments, and non-accruals against the last available quarter. Improved cash coverage without worsening concessions weakens the stress hypothesis.",
       "ML-20261124-08 / Forecast discipline: freeze each rule's baseline, horizon, threshold, and original text before evaluating outcomes. Expired predictions remain expired. Report missing observations rather than assigning a favorable result from a later unrelated event."
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "display_date": "Dated 2026-11-30",
+    "title": "A Rebound Still Waiting For Breadth",
+    "href": "posts/2026-11-30-rebound-without-breadth-confirmation.html",
+    "rules": [
+      "Test whether breadth adds predictive information beyond the initial leadership rebound, using fixed forward horizons and out-of-sample evaluation.",
+      "Classify falling yields jointly with breadth and credit spreads ; do not label every bond rally liquidity relief.",
+      "Define volatility -compression failure before testing. Low volatility alone is not a bearish signal.",
+      "Freeze the preferred scenario, alternative, trigger, and expiry at publication time; record later revisions without rewriting the original forecast.",
+      "Match instrument identity and split basis before comparing levels with prices. Separate a price touch, a confirmed trigger, and an executable fill."
+    ]
   }
 ]
