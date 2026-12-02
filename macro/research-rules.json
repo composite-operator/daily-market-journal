@@ -2941,5 +2941,18 @@
       "Freeze the preferred scenario, alternative, trigger, and expiry at publication time; record later revisions without rewriting the original forecast.",
       "Match instrument identity and split basis before comparing levels with prices. Separate a price touch, a confirmed trigger, and an executable fill."
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "display_date": "Dated 2026-12-01",
+    "title": "Risk Appetite Outpaces Financing Relief",
+    "href": "posts/2026-12-01-risk-appetite-outpaces-financing-relief.html",
+    "rules": [
+      "Separate observations from mechanisms: a rising stock index and falling bond price do not prove a direct capital transfer.",
+      "Test whether broader participation adds information beyond the leadership rebound; do not reward a convincing story without an out-of-sample result.",
+      "Freeze the preferred path, alternative, trigger, invalidation, and expiry before evaluating outcomes.",
+      "Preserve canceled setups and later revisions as separate events. No hindsight credit for a superseded level.",
+      "Keep original risk, current stop, model entry, and actual execution distinct. Adjust instruments and corporate actions consistently."
+    ]
   }
 ]
