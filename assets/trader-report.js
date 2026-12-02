@@ -8,6 +8,6 @@ document.addEventListener("DOMContentLoaded", () => {
       panel.hidden = filter.value !== "All channels" && filter.value !== panel.dataset.category;
       if (!panel.hidden) count += 1;
     });
-    document.getElementById("macro-count").textContent = `${count} indicators`;
+    document.getElementById("macro-count").textContent = `${count} ${count === 1 ? "indicator" : "indicators"}`;
   });
 });
