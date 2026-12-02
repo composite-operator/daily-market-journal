@@ -1,0 +1,32 @@
+.macro-dashboard { background:transparent; border:0; border-radius:0; padding:24px 0; }
+.macro-heading { display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+.macro-heading h2 { margin:4px 0 12px; font-size:28px; }
+.macro-heading select { padding:8px 12px; border:1px solid var(--line); background:var(--panel); color:var(--ink); border-radius:4px; font:inherit; }
+.macro-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.macro-panel { min-width:0; border:1px solid var(--line); border-radius:6px; padding:20px; background:var(--panel); }
+.macro-panel[hidden] { display:none; }
+.macro-panel h3 { margin:6px 0 10px; font-size:20px; line-height:1.3; }
+.macro-panel p { font-size:14px; line-height:1.55; }
+.macro-panel .macro-category { font-size:11px; text-transform:uppercase; font-weight:800; margin:0; color:var(--accent); letter-spacing:0; }
+.macro-panel .macro-value { font-size:29px; line-height:1.2; font-weight:800; margin:0 0 6px; }
+.macro-value span { font-size:13px; font-weight:500; }
+.macro-stamp,.macro-method,.macro-scope { font-size:13px; color:var(--muted); }
+.macro-delta { font-variant-numeric:tabular-nums; font-weight:700; }
+.macro-chart { display:block; width:100%; aspect-ratio:460/207; overflow:visible; }
+.macro-chart text { font:11px system-ui,sans-serif; fill:var(--muted); }
+.chart-grid { stroke:var(--line); stroke-width:1; }
+.chart-zero { stroke:var(--muted); stroke-dasharray:4 3; }
+.chart-line { fill:none; stroke:#128b8a; stroke-width:2.5; }
+.chart-dot,.chart-bar { fill:#128b8a; }
+.macro-panel[data-category="Credit"] .chart-line { stroke:#d58e28; }
+.macro-panel[data-category="Credit"] .chart-dot { fill:#d58e28; }
+.macro-panel[data-category="Flows"] .chart-bar { fill:#537fce; }
+.macro-panel[data-category="Market trends"] .chart-line { stroke:#bd628b; }
+.macro-panel[data-category="Market trends"] .chart-dot { fill:#bd628b; }
+.macro-panel details { border-top:1px solid var(--line); padding-top:10px; }
+.macro-panel summary { cursor:pointer; font-size:13px; font-weight:700; }
+.macro-panel details table { font-size:12px; }
+.report-jumps { display:flex; gap:10px 22px; flex-wrap:wrap; padding:12px 0; border-bottom:1px solid var(--line); font-size:14px; }
+@media(min-width:1450px) { .macro-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:700px) { .macro-grid { grid-template-columns:1fr; } .macro-heading h2 { font-size:24px; } .macro-panel { padding:16px; } }
+@media print { .macro-panel { break-inside:avoid; } .macro-heading label { display:none; } .macro-panel[hidden] { display:block; } }

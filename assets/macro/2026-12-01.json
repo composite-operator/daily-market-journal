@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "session_date": "2026-12-01",
+  "observation_cutoff": "2026-12-01",
+  "retrieved_at": "2026-12-02T12:30:57+00:00",
+  "capture_method": "Verified recent observation tables on official public release pages; longer-history CSV connection failed.",
+  "coverage_note": "Recent observations, not live quotes. Daily, weekly, and monthly windows differ. This is a US-centered cross-border and funding panel, not a complete measure of global liquidity.",
+  "method_note": "Charts use native units and calendar dates. Missing observations are not filled. Changes compare the first and last displayed valid observations, not a standard rolling period. Revised data retrieved after the session are not a point-in-time backtest. Flow estimates, liquidity stocks, credit conditions, and prices are separate evidence types.",
+  "series": [
+    {
+      "id": "ICI_EQUITY",
+      "title": "Equity fund allocations",
+      "category": "Flows",
+      "frequency": "Weekly",
+      "kind": "bar",
+      "unit": "USD bn",
+      "decimals": 2,
+      "provider": "Investment Company Institute",
+      "url": "https://www.ici.org/research/stats/combined_flows",
+      "chart_url": "https://www.ici.org/research/stats/combined_flows",
+      "released_on": "2026-11-25",
+      "reading": "Positive net allocations accelerated across this five-week window. These lagged flows support the risk-appetite case, not a claim about today's buying.",
+      "limitation": "Combined estimated long-term mutual fund net cash flow and ETF net issuance. Not exchange turnover or proof that a specific seller funded a specific buyer. Millions converted to billions. Weekly estimates are revised.",
+      "observations": [
+        [
+          "2026-10-21",
+          20.665
+        ],
+        [
+          "2026-10-28",
+          11.081
+        ],
+        [
+          "2026-11-04",
+          17.432
+        ],
+        [
+          "2026-11-11",
+          37.022
+        ],
+        [
+          "2026-11-18",
+          55.844
+        ]
+      ]
+    },
+    {
+      "id": "ICI_BOND",
+      "title": "Bond fund allocations",
+      "category": "Flows",
+      "frequency": "Weekly",
+      "kind": "bar",
+      "unit": "USD bn",
+      "decimals": 2,
+      "provider": "Investment Company Institute",
+      "url": "https://www.ici.org/research/stats/combined_flows",
+      "chart_url": "https://www.ici.org/research/stats/combined_flows",
+      "released_on": "2026-11-25",
+      "reading": "The latest week turned negative. Equity inflows alongside bond outflows describe allocation divergence; they do not establish a direct transfer between the two.",
+      "limitation": "Combined estimated mutual fund net cash flow and ETF net issuance for bond funds. Not all bond ownership or total credit creation. Millions converted to billions. Weekly estimates are revised.",
+      "observations": [
+        [
+          "2026-10-21",
+          -0.169
+        ],
+        [
+          "2026-10-28",
+          3.164
+        ],
+        [
+          "2026-11-04",
+          2.353
+        ],
+        [
+          "2026-11-11",
+          1.708
+        ],
+        [
+          "2026-11-18",
+          -5.115
+        ]
+      ]
+    },
+    {
+      "id": "FORLTTREASNET69995",
+      "title": "Foreign Treasury purchases",
+      "category": "Flows",
+      "frequency": "Monthly",
+      "kind": "bar",
+      "unit": "USD bn",
+      "decimals": 2,
+      "provider": "US Treasury TIC, Federal Reserve Board, and New York Fed via FRED",
+      "url": "https://fred.stlouisfed.org/series/FORLTTREASNET69995",
+      "released_on": "2026-11-18",
+      "reading": "September remained a net buying month, below August. The long reporting lag prevents using it as a December trading trigger.",
+      "limitation": "Foreign net purchases of long-term US Treasury securities, excluding international organizations. Includes Fed staff estimates. Valuation changes are excluded. Monthly dates identify the observation month, not the release day. Millions converted to billions.",
+      "observations": [
+        [
+          "2026-05-01",
+          58.357
+        ],
+        [
+          "2026-06-01",
+          4.979
+        ],
+        [
+          "2026-07-01",
+          -3.802
+        ],
+        [
+          "2026-08-01",
+          107.804
+        ],
+        [
+          "2026-09-01",
+          83.454
+        ]
+      ]
+    },
+    {
+      "id": "NFCICREDIT",
+      "title": "Credit conditions",
+      "category": "Credit",
+      "frequency": "Weekly",
+      "unit": "index",
+      "decimals": 3,
+      "provider": "Federal Reserve Bank of Chicago via FRED",
+      "url": "https://fred.stlouisfed.org/series/NFCICREDIT",
+      "released_on": "2026-11-25",
+      "reading": "Near zero and slightly negative: close to historical average, on the looser side. This panel does not confirm a broad credit seizure.",
+      "limitation": "NFCI credit subindex. Positive means tighter than its historical average; negative means looser. Not a bond spread or direct default probability. Lagged and subject to revision. A small change is not a standalone trade signal.",
+      "observations": [
+        [
+          "2026-10-23",
+          -0.007
+        ],
+        [
+          "2026-10-30",
+          -0.007
+        ],
+        [
+          "2026-11-06",
+          -0.007
+        ],
+        [
+          "2026-11-13",
+          -0.008
+        ],
+        [
+          "2026-11-20",
+          -0.01
+        ]
+      ]
+    },
+    {
+      "id": "WRESBAL",
+      "title": "US bank reserve balances",
+      "category": "Liquidity",
+      "frequency": "Weekly average",
+      "unit": "USD bn",
+      "decimals": 1,
+      "provider": "Federal Reserve Board, H.4.1 via FRED",
+      "url": "https://fred.stlouisfed.org/series/WRESBAL",
+      "released_on": "2026-11-27",
+      "reading": "Reserves increased across the displayed month, then slipped in the latest week. This is counterevidence to a simple uninterrupted reserve-drain narrative.",
+      "limitation": "Bank balances at the Federal Reserve, weekly averages. A stock of central-bank liabilities, not money flowing into stocks and not global liquidity. Millions converted to billions. Changes can reflect Treasury cash and other balance-sheet factors.",
+      "observations": [
+        [
+          "2026-10-28",
+          2893.77
+        ],
+        [
+          "2026-11-04",
+          2930.088
+        ],
+        [
+          "2026-11-11",
+          2960.603
+        ],
+        [
+          "2026-11-18",
+          2979.656
+        ],
+        [
+          "2026-11-25",
+          2963.667
+        ]
+      ]
+    },
+    {
+      "id": "SOFR",
+      "title": "Secured overnight funding",
+      "category": "Liquidity",
+      "frequency": "Daily",
+      "unit": "%",
+      "decimals": 2,
+      "provider": "Federal Reserve Bank of New York via FRED",
+      "url": "https://fred.stlouisfed.org/series/SOFR",
+      "released_on": "2026-12-01",
+      "reading": "Overnight secured financing rose into month-end. Persistence after month-end matters more than one elevated fixing.",
+      "limitation": "SOFR is a broad Treasury repo financing rate, not unsecured credit. Calendar and collateral effects can move it. Compare with the same-day reserve rate before attributing a move to reserve scarcity. Thanksgiving has no observation.",
+      "observations": [
+        [
+          "2026-11-24",
+          3.94
+        ],
+        [
+          "2026-11-25",
+          3.95
+        ],
+        [
+          "2026-11-26",
+          null
+        ],
+        [
+          "2026-11-27",
+          3.98
+        ],
+        [
+          "2026-11-30",
+          4.03
+        ]
+      ]
+    },
+    {
+      "id": "DGS10",
+      "title": "10-year Treasury yield",
+      "category": "Market trends",
+      "frequency": "Daily",
+      "unit": "%",
+      "decimals": 2,
+      "provider": "Federal Reserve Board, H.15 via FRED",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "released_on": "2026-12-01",
+      "reading": "Financing remains demanding at 4.93%. This short window shows fluctuation, not a demonstrated multi-month acceleration.",
+      "limitation": "Nominal constant-maturity yield. Includes real-rate, inflation-compensation, and other premiums. Not a direct flow. Thanksgiving has no observation. Four valid readings are too few to establish a lasting regime.",
+      "observations": [
+        [
+          "2026-11-24",
+          4.91
+        ],
+        [
+          "2026-11-25",
+          4.85
+        ],
+        [
+          "2026-11-26",
+          null
+        ],
+        [
+          "2026-11-27",
+          4.94
+        ],
+        [
+          "2026-11-30",
+          4.93
+        ]
+      ]
+    },
+    {
+      "id": "DFII10",
+      "title": "10-year real Treasury yield",
+      "category": "Market trends",
+      "frequency": "Daily",
+      "unit": "%",
+      "decimals": 2,
+      "provider": "Federal Reserve Board, H.15 via FRED",
+      "url": "https://fred.stlouisfed.org/series/DFII10",
+      "released_on": "2026-12-01",
+      "reading": "A positive 2.78% real yield remains a hurdle for distant earnings and non-yielding assets. It is slightly lower than the first displayed reading.",
+      "limitation": "TIPS constant-maturity yield, not a forecast of realized returns or a pure policy-expectations measure. Inflation-indexed bond liquidity affects pricing. Thanksgiving has no observation.",
+      "observations": [
+        [
+          "2026-11-24",
+          2.79
+        ],
+        [
+          "2026-11-25",
+          2.73
+        ],
+        [
+          "2026-11-26",
+          null
+        ],
+        [
+          "2026-11-27",
+          2.79
+        ],
+        [
+          "2026-11-30",
+          2.78
+        ]
+      ]
+    },
+    {
+      "id": "DTWEXBGS",
+      "title": "Broad trade-weighted dollar",
+      "category": "Market trends",
+      "frequency": "Daily",
+      "unit": "index",
+      "decimals": 2,
+      "provider": "Federal Reserve Board, H.10 via FRED",
+      "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+      "released_on": "2026-11-30",
+      "reading": "Broad dollar readings are nearly flat across this short window. That does not confirm a fresh dollar squeeze.",
+      "limitation": "Nominal broad trade-weighted index, January 2006=100. Not ICE DXY; the baskets differ. Latest available observation is several days before the session. Thanksgiving has no observation.",
+      "observations": [
+        [
+          "2026-11-23",
+          124.0404
+        ],
+        [
+          "2026-11-24",
+          123.9998
+        ],
+        [
+          "2026-11-25",
+          124.1034
+        ],
+        [
+          "2026-11-26",
+          null
+        ],
+        [
+          "2026-11-27",
+          123.9881
+        ]
+      ]
+    },
+    {
+      "id": "DCOILWTICO",
+      "title": "WTI spot crude",
+      "category": "Market trends",
+      "frequency": "Daily",
+      "unit": "USD/bbl",
+      "decimals": 2,
+      "provider": "US Energy Information Administration via FRED",
+      "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "released_on": "2026-11-25",
+      "reading": "Spot crude fell over the displayed week. A later futures rebound can coexist with this lagged decline; neither alone establishes demand destruction.",
+      "limitation": "Cushing physical spot price, not the front-month futures contract used in trade charts. Last observation November 24. Do not substitute it for a December 1 executable quote or compare unlike contracts as if identical.",
+      "observations": [
+        [
+          "2026-11-18",
+          86.81
+        ],
+        [
+          "2026-11-19",
+          86.78
+        ],
+        [
+          "2026-11-20",
+          87.59
+        ],
+        [
+          "2026-11-23",
+          81.42
+        ],
+        [
+          "2026-11-24",
+          82.24
+        ]
+      ]
+    }
+  ]
+}

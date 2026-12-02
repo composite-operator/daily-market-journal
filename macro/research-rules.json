@@ -2945,14 +2945,18 @@
   {
     "date": "2026-12-01",
     "display_date": "Dated 2026-12-01",
-    "title": "Risk Appetite Outpaces Financing Relief",
+    "title": "The Rebound Rewrites The Entry Map",
     "href": "posts/2026-12-01-risk-appetite-outpaces-financing-relief.html",
     "rules": [
       "Separate observations from mechanisms: a rising stock index and falling bond price do not prove a direct capital transfer.",
       "Test whether broader participation adds information beyond the leadership rebound; do not reward a convincing story without an out-of-sample result.",
       "Freeze the preferred path, alternative, trigger, invalidation, and expiry before evaluating outcomes.",
       "Preserve canceled setups and later revisions as separate events. No hindsight credit for a superseded level.",
-      "Keep original risk, current stop, model entry, and actual execution distinct. Adjust instruments and corporate actions consistently."
+      "Keep original risk, current stop, model entry, and actual execution distinct. Adjust instruments and corporate actions consistently.",
+      "Join each observation to its publication date. Freeze the retrieval vintage; do not give a historical strategy revised data it could not have known.",
+      "Distinguish measured allocations from liquidity stocks, funding rates , and price proxies. Never label a reserve change as stock-market inflow.",
+      "Test whether persistent SOFR -minus-IORB pressure adds predictive value after controlling for month-end and quarter-end effects; one fixing is not a crisis signal.",
+      "Compare fund-flow and credit states only after release, with fixed horizons and walk-forward validation. Reject a rule that depends on selecting the later winning chart."
     ]
   }
 ]
