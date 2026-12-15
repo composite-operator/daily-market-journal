@@ -2958,5 +2958,22 @@
       "Test whether persistent SOFR -minus-IORB pressure adds predictive value after controlling for month-end and quarter-end effects; one fixing is not a crisis signal.",
       "Compare fund-flow and credit states only after release, with fixed horizons and walk-forward validation. Reject a rule that depends on selecting the later winning chart."
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "display_date": "Dated 2026-12-14",
+    "title": "The Dollar Climbs as the Bounce Fails",
+    "href": "posts/2026-12-14-the-dollar-climbs-as-the-bounce-fails.html",
+    "rules": [
+      "Freeze Monday's high and low. Score the next three closes and five-session maximum adverse move before revising the failed-rally hypothesis.",
+      "Compare failed QQQ breakouts with and without IWM confirmation. Reject the extra filter if its benefit disappears after costs in rolling holdouts.",
+      "Separate falling-real- yield weeks by dollar direction. Compare five-day TLT , gold and QQQ returns against a volatility -matched sample.",
+      "Measure secured funding relative to reserve interest on the same date. Test two consecutive spreads above ten basis points against rate-hike weeks without a premium.",
+      "Join flows and credit by release time, not observation date. Exclude revised history when the original vintage is unavailable for a real-time test.",
+      "Count overlapping copper and steel exposures as one risk group. Compare portfolio drawdown with equal ticker weighting.",
+      "Keep the first price touch separate from a qualified entry. For AMD , timestamp both momentum conditions before measuring the next ten sessions.",
+      "Preserve canceled plans in a separate sample. Score a missed move without assigning a fill, a profit or a loss to the model.",
+      "Do not infer a stopped trade's exit from the stop level. Include gaps, slippage and unknown outcomes; never retroactively reopen a lot after a reversal."
+    ]
   }
 ]

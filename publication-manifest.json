@@ -6,11 +6,15 @@
     },
     {
       "path": "archive/index.html",
-      "sha256": "52a5a868d0e0ee75fde3ca30f25307f454b4778a38f900334065a7f213bda668"
+      "sha256": "d61627bb5dd6924b9f9e78fab688a92c765945df56c2bf6e076651acb7650205"
     },
     {
       "path": "assets/macro/2026-12-01.json",
       "sha256": "1a805a1d189bc5f44231f07f4fb77f510f59d7954289f10bf7222e9ede87be54"
+    },
+    {
+      "path": "assets/macro/2026-12-14.json",
+      "sha256": "2c3ba674d80bb3fd2705789bcbb6eef3ff6a0b69aade1331517b63ef9223d17c"
     },
     {
       "path": "assets/style.css",
@@ -34,7 +38,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "77150e3d49e2bd2267fe25121c079c3b087a67c4f1d572030e4adc6c5e9a5999"
+      "sha256": "40993bf8bea90c5c1e6a1e9652cc8b0863d8ce9fd2a1fc8acc18eef41fc62974"
     },
     {
       "path": "library/assets/figures/bitcoin_vs_m2.png",
@@ -174,15 +178,15 @@
     },
     {
       "path": "library/capitalflows_textbook.html",
-      "sha256": "37f0adca4ee754a33e4457ecdb9df19d95b109b50710b123a1926788c0058128"
+      "sha256": "c7c0ea8697e7ab4138c77e15c8f66e88223826f6d6a2f965f7a6974fd6646a5b"
     },
     {
       "path": "library/educational_materials.html",
-      "sha256": "605b1a734d8a7e5fe2ccae312746ebe114ff6c47a43773284d620c3664c10eb1"
+      "sha256": "db3051e170103d8f0387cd002ec2f501c15b7271de7d1c64cf345cfbf95bc307"
     },
     {
       "path": "library/index.html",
-      "sha256": "3ba2e4088604374a5c9f0d25d5bf521870329b08a78e35007051f562be18fd79"
+      "sha256": "a0fe54d4e15e38146d0cf8f9f2d957fe367b662bc3c57f304ca2f288c64628f5"
     },
     {
       "path": "library/macro-regime-operating-manual.pdf",
@@ -190,7 +194,7 @@
     },
     {
       "path": "library/private_credit_risk_curve_pamphlet.html",
-      "sha256": "614fa7ff3ac0f48081893c2832b0b700d9ec58d0a98310e331b787e7cda070d6"
+      "sha256": "3161adf610373822c24e37248c4db44f7d812b6b4ad6936a53014974e6482ab6"
     },
     {
       "path": "library/private_credit_risk_curve_pamphlet.pdf",
@@ -198,7 +202,7 @@
     },
     {
       "path": "library/private_credit_risk_curve_pamphlet_v1.html",
-      "sha256": "ac7a3811a37b01c47408f614dc30df76ea638709e608cb3b12b4e4a341b94440"
+      "sha256": "a6cda72783df597f5814a2096afbbb1e398e61dbfc7602bb225d8bba0a8cfad6"
     },
     {
       "path": "library/private_credit_risk_curve_pamphlet_v1.pdf",
@@ -210,1599 +214,1611 @@
     },
     {
       "path": "macro/index.html",
-      "sha256": "8bc80ca97abcffcb62809f98e4c28a61367671f0560c8557e35d46c7d7c637d4"
+      "sha256": "0887d774f3c573b799906c7a0080133376689047b93a8bf1602636cc7aaa725e"
     },
     {
       "path": "macro/posts.json",
-      "sha256": "9167dd5281951c602c8f263b840994f2004fad388d42427e3bd7083064e7ee17"
+      "sha256": "64353a082fa4c2120e95ff30363e9ec4cbcd3ae8f18e5706897d1fc38ddb19e8"
     },
     {
       "path": "macro/posts/2023-03-16-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "c06f756409c29751662f0180b853f8a2ce7d5d6b18ecae5a820b83d58758c9d6"
+      "sha256": "15510d55b88921f689a816523b316e7c7f5c099782eb34d27a59249c6ec6a7fa"
     },
     {
       "path": "macro/posts/2023-03-17-commodity-signals-split-the-macro-tape.html",
-      "sha256": "378a273ad462c3c2f8a589d9674d5edeea24aeab353a6cee748268cfe9214735"
+      "sha256": "9156fe093a53887df140b6b2ad942ba786ff14b34bd9e4c320f91ca17cd8519b"
     },
     {
       "path": "macro/posts/2023-03-19-tech-leadership-faces-a-defensive-test.html",
-      "sha256": "851dce902ff33d88f800c900284442802b7eca6442105d53851861e151d2382c"
+      "sha256": "1ae55169dd3d255926bffde05eca92e62b113e4ec5d6e5560567e423ec460978"
     },
     {
       "path": "macro/posts/2023-03-20-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "6cb94b8571fbbd8bd484243433a086873cbe6808a3134b0b090347371f9854c1"
+      "sha256": "95681b2187f812b7dd25a556e7d21b570f55db148f0537482a099c5e371f022f"
     },
     {
       "path": "macro/posts/2023-03-21-dollar-fx-leadership-tests-a-broader-advance.html",
-      "sha256": "525f9ffefd50e740ec6484ebf5d29c80665f5a6278f33982c30852ffddf9ef29"
+      "sha256": "7495e7b5ec95097175e5e3f8d51fcce0bd520c068efeb4237ba50610377e9cb1"
     },
     {
       "path": "macro/posts/2023-03-22-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "df4329ebe0ee7fb2803cc9997e3edb2a59dbfbf008e906bf036af3d82ec51839"
+      "sha256": "83a9c2e94c4e711316e8d4fc4148dc9a7212cafb7edbbbaad2ee80beb1eb4752"
     },
     {
       "path": "macro/posts/2023-03-23-tech-leadership-faces-a-defensive-test.html",
-      "sha256": "2a938ed5b4601dc26425b740f35de402f0488b9eee05db6a8b896f6053f4d6d9"
+      "sha256": "29fe3fa8b624d5bd2bc16af7a9081b3564f9ca84ddeee1f2af0f1e9707107f01"
     },
     {
       "path": "macro/posts/2023-03-31-commodity-signals-split-the-macro-tape.html",
-      "sha256": "1cbfa9ba96eda61b8c86dca6aafade5d3de69090c4e7cc01866bd76708e48e12"
+      "sha256": "13a2d58b0ceb21aa030e1f30bbadafdfd083b57d2a2b4d785889d4d7acd484aa"
     },
     {
       "path": "macro/posts/2023-04-03-commodity-pressure-tightens-the-risk-map.html",
-      "sha256": "fa23e54c0c20637cd9f7e413174585b6e1adc4c9b3f415c15a063796390966ca"
+      "sha256": "9c393ca9e23e39cc6d5e48c7a8b93f29a2fac4eb80189da4b58da3fffa5fa667"
     },
     {
       "path": "macro/posts/2023-04-04-commodity-signals-split-the-macro-tape.html",
-      "sha256": "89b548aa735a1ab300428cf6f693995f64287de69fdd1c141ad6c06a6eb33da0"
+      "sha256": "33687b19113317070df5dc667e29b9115f4c12c65cf50bdedd7bfaf427a47e39"
     },
     {
       "path": "macro/posts/2023-04-05-commodity-signals-split-the-macro-tape.html",
-      "sha256": "f4eaef9b8daaf4b658d8a1c361b903de9eaff8bd546f15775678636e1e685657"
+      "sha256": "619ecde0f69d2725d2874422bc15be8cc12f379c705eb81cb391a8fff5d97f35"
     },
     {
       "path": "macro/posts/2023-04-13-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "ac8b2fcfc33d3ba613a85e9e04972a58a4c0388b73440992bfc598861878ef67"
+      "sha256": "fbc439908ba0978ddaa2e4fb7157c2ed2843e82ba2aee4cb8df419c1a21be3de"
     },
     {
       "path": "macro/posts/2023-04-17-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "456baee5b159da8762fe0233f18493409f826230e6fc5036d360dc126bfdba63"
+      "sha256": "7209f7f49616d872a350950b4b4828319661adab93fa932655bfbeb6cdab5099"
     },
     {
       "path": "macro/posts/2023-04-21-commodity-signals-split-the-macro-tape.html",
-      "sha256": "63f381db690870bf7087ac401196ecce06384347268d5bcb45ad0f2f9cd77ebc"
+      "sha256": "c101e85d21f6f7be60e0b34037aa5aa8ab212c9bcf3ff2d0c87dca3d659b342f"
     },
     {
       "path": "macro/posts/2023-04-25-volatility-keeps-the-tape-on-trial.html",
-      "sha256": "f0acfd096ebd60da1d48ad4207e33d573531c7304ff07108ebec29e1d1d20922"
+      "sha256": "674899568a2badb70c80b2e193507d5048efe5548df9279c9fda4790b383845c"
     },
     {
       "path": "macro/posts/2023-05-02-volatility-keeps-the-tape-on-trial.html",
-      "sha256": "8f94b8d20e041067113f4f0d86027137ec868ee15a813f549ccd65e8d8427834"
+      "sha256": "40ff05376d7f3f2efa48926b4dfc390fa43966e369c4a2942191b89df9c4d9c2"
     },
     {
       "path": "macro/posts/2023-07-24-emerging-markets-and-volatility-define-the-risk-test.html",
-      "sha256": "92144688dcad9765711752bbacad05b5f800302ed5d4fe83ce264b1221b4fdd2"
+      "sha256": "0397fdfe54325856b37bf29a800da481e5da38e10fc4590e63a869ff561065c7"
     },
     {
       "path": "macro/posts/2024-06-07-rates-credit-pressure-puts-risk-on-defense.html",
-      "sha256": "d5b60818ecb8f14c04856904e4c2f2cd288c1808055467eb27c07196bfae025d"
+      "sha256": "b212c60696f3a11c92d4e48d3c934971d2623eec772ba79387fe6022de34dc31"
     },
     {
       "path": "macro/posts/2024-06-11-emerging-markets-and-rates-credit-define-the-risk-test.html",
-      "sha256": "6d544143d542cf2d035a5398ef7ccb6fad6ded527c2569c8d033da0b90938e9f"
+      "sha256": "be16a96d460fca2b7967fd7ff1b41c52d8d2c13f4a0c018916dfb8c43a894843"
     },
     {
       "path": "macro/posts/2024-06-13-breadth-small-caps-and-metals-miners-define-the-risk-tes.html",
-      "sha256": "7c63860762239e4d0bbba4a6703771654e5f33d790b5361608689b4de8760b8e"
+      "sha256": "b6c32a9375652fd3bf7fbf567a67bf7b49762e9dea4a54679fdd921e244903f7"
     },
     {
       "path": "macro/posts/2024-07-08-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "bb8e3992f558612e15968007649a781ea9a48998693572e525cdfd8a3d7ebd48"
+      "sha256": "d75ad7233829fa4b4022499fbdcccb5d59c04fe5de4e400df9006682f296c739"
     },
     {
       "path": "macro/posts/2025-07-10-rates-credit-and-crypto-define-the-risk-test.html",
-      "sha256": "4dd119ab76ee6cd1741cba7cbcc9f8baac890e4adbb47a14b5fd169f1451400a"
+      "sha256": "7fa74e2ccdc40718c0f3cf8080ff8dc473e0910b29404d1434ee8296a48e741f"
     },
     {
       "path": "macro/posts/2025-07-15-breadth-small-caps-leadership-tests-a-broader-advance.html",
-      "sha256": "2456bc7c303b3d489bcba9a3c97c966828e687c6da49bb8504f293e398e14493"
+      "sha256": "8b35cbcbe6929e0ae0e5e01f15d94a89d7e6b58af517533d791ce6fdcec38fd6"
     },
     {
       "path": "macro/posts/2025-12-04-tech-leadership-reopens-the-risk-window.html",
-      "sha256": "d3d4aeefe7cb616e37592d2b95827ea657d6862dc0ea1560a1eb415d7c360f77"
+      "sha256": "f8843f1ca10b3ddda6661a4cec0c087eaf5a73fdab4923e2433d3a81cc80d546"
     },
     {
       "path": "macro/posts/2025-12-12-industrials-and-rates-credit-define-the-risk-test.html",
-      "sha256": "34e11ccf884aed0e8aa3121c6a57aea247adccd158d62a7ca1eb53b561073e0b"
+      "sha256": "c2c20ec4ecb673bac7534f3f02467c19b09bfc7ee3b921ba521f47a2fc1f791a"
     },
     {
       "path": "macro/posts/2025-12-16-volatility-keeps-the-tape-on-trial.html",
-      "sha256": "80d0243e8bdfb962099519e136557e6f31ae2f510a699e75a1417e20f12a52c2"
+      "sha256": "22df906820a6764e03ddbd53b15f62d6738448b4a13561bd30e88b8eb2427579"
     },
     {
       "path": "macro/posts/2025-12-17-emerging-markets-and-crypto-define-the-risk-test.html",
-      "sha256": "3e96b48b87b2edccb8e13a5c4df7696e2c0b73cb32d958d34a6b677a7d535353"
+      "sha256": "1b4758b2f865b82314662345fdc06f744be01c32adc9022d2aa26f30b45fa431"
     },
     {
       "path": "macro/posts/2025-12-18-volatility-keeps-the-tape-on-trial.html",
-      "sha256": "b711dfe47188911d06996167d8e6e6811a1f99c6e41e16ea34d32ef4cfadb4ae"
+      "sha256": "f5063404d2fc771e9656beb683d87c9388811517f1c84410a8c34ab745d6e673"
     },
     {
       "path": "macro/posts/2026-01-06-commodity-signals-split-the-macro-tape.html",
-      "sha256": "5bed31fc5e2aede2df8285f5d72a02626bfc5d98c56e555f42b5f617682b727e"
+      "sha256": "42de52a4476593e124c91c220476b6ca377f571ec1659eb79a8ff9cf83201c34"
     },
     {
       "path": "macro/posts/2026-01-07-commodity-signals-split-the-macro-tape.html",
-      "sha256": "85691c351dadfa22fa381838d41dc9ba72f739d70473e1d337b4292e66f5d7ce"
+      "sha256": "5cb4864be2fd2ffb6c2872df4583280f4c08cdd1c2d539d6ae5571e8c40b2928"
     },
     {
       "path": "macro/posts/2026-01-12-commodity-signals-split-the-macro-tape.html",
-      "sha256": "f85b0f7b98a772b1c03f0dbde5340d9e8eb0591058d973d5699971e75798e66d"
+      "sha256": "ad7078f9a1718ea1e358bda51fb6b2547ccac51d83ada9733b9071a0fde39b0c"
     },
     {
       "path": "macro/posts/2026-01-13-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "018e95535304ba3268f225d2bf0dc168be1d8e8495b17cd6f1b07b1b3d4c79bd"
+      "sha256": "fd2228856c0a891a0bdfb2dc0344322811d966e6896e86a559fe38d6ee2f7f8c"
     },
     {
       "path": "macro/posts/2026-01-15-industrials-leadership-tests-a-broader-advance.html",
-      "sha256": "64c7051f8f3da1472f7ea5e37ac3cd266ce184b27e2a402e8be73b3362d71caf"
+      "sha256": "44e62f3cfe9d8a589b394f2bb1b82c56a42e051a2edfe0f25ce1d875f4c6df8a"
     },
     {
       "path": "macro/posts/2026-01-22-commodity-signals-split-the-macro-tape.html",
-      "sha256": "56bb0df04d693f7e39f8ee937f0f2e75475bef59b2bb83c3dda536122b550797"
+      "sha256": "bedf1ffd41f479ff787fb1352199105ec1b19658b2ea40f6f3ffe5123f1f80cb"
     },
     {
       "path": "macro/posts/2026-01-26-commodity-strength-broadens-the-risk-tape.html",
-      "sha256": "b8b11a1fd79356d4b9ace810af6e02726c959dc9d45cda03db607296e4412952"
+      "sha256": "a5bca2811ed310ac2f649baba14790df6b9a266e3b82e98dfaa0091e553eaf9d"
     },
     {
       "path": "macro/posts/2026-01-27-commodity-signals-split-the-macro-tape.html",
-      "sha256": "20fb2020b90d1afafc8e4ff7f3f93e2201fdd16a7459557f09503fbe6dfce57c"
+      "sha256": "71a0c030a416a9f07165631707bb97f726ae567d61c9c24ee04dc8069376ab6a"
     },
     {
       "path": "macro/posts/2026-01-28-commodity-signals-split-the-macro-tape.html",
-      "sha256": "664d50caf592d79cbd45189b254c49dceeca5b53fbcdadba16695f257b8c8b8f"
+      "sha256": "f205e1527d6feb07ea76397bef728413ab7c409d0237f556d989f8c906f3a695"
     },
     {
       "path": "macro/posts/2026-01-29-commodity-signals-split-the-macro-tape.html",
-      "sha256": "d230adac1e4784b22f3f384c38f78b508c6f2fe5b738b36343556550f9cc38af"
+      "sha256": "46f3f5de798d0d9a8be4be4339a7f3e9f1fa5b797819645adaf5130a40d0ae5a"
     },
     {
       "path": "macro/posts/2026-02-02-commodity-signals-split-the-macro-tape.html",
-      "sha256": "23fe5eb5c452281fcfb8bb8c5a57e401fb73afe1156b0082141d2735c0073002"
+      "sha256": "71d55f5ad9c7acb6fb67d30423eee72a06024512ded7b0ba5d0c572575238cf9"
     },
     {
       "path": "macro/posts/2026-02-03-commodity-pressure-tightens-the-risk-map.html",
-      "sha256": "7ffef3163fdb4271325ac0593ab17014ca3cd80a91be3964c50a90da70260b39"
+      "sha256": "7d562536536c1bee44f08ce8ff3689ba38b4a75b33f53fc36d68911a85a3d636"
     },
     {
       "path": "macro/posts/2026-02-04-tech-ai-and-metals-miners-define-the-risk-test.html",
-      "sha256": "2c8308e41c097438f9643ebbc567f6e503c8c2ed98dd151983dcb7fbe3fccabd"
+      "sha256": "292a786c402a3f1980c70e7662d85b99d256013a0c751569379e86528323925a"
     },
     {
       "path": "macro/posts/2026-02-05-commodity-signals-split-the-macro-tape.html",
-      "sha256": "e881dc68d1a1b73908df537958bf484298e54d1501365a316998288c2c00f5c1"
+      "sha256": "e91a6e4a23df0e8e450f747c37bfc6e336c96068da1e56afff1533da68d14c96"
     },
     {
       "path": "macro/posts/2026-02-06-tech-ai-and-metals-miners-define-the-risk-test.html",
-      "sha256": "a4404666cc18e76642a55b751513e0c78be1abc0aeff5a1fdf3dcfb2a494e112"
+      "sha256": "d8069bc091292942032f549339ad7f341c0430c0c44e4eaa8eab1500fcc7a5d8"
     },
     {
       "path": "macro/posts/2026-02-10-commodity-signals-split-the-macro-tape.html",
-      "sha256": "4a54403cb46b4b5e753227e39f53f255faee9134468f6f61e79cd6d1900225ea"
+      "sha256": "2c3ef7ecfd6cf7843d12a49051b84e3a13774fc7065dd65864ce031afb996653"
     },
     {
       "path": "macro/posts/2026-02-11-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "031b01e7e44a25eff3ec43fb4017959515099177c9ba72c79ff485f689eaf5c4"
+      "sha256": "dfd1983f82276ec4a9d02519ddf1985e119c543a0e8d517c7f1ab18e1b136ace"
     },
     {
       "path": "macro/posts/2026-02-12-commodity-signals-split-the-macro-tape.html",
-      "sha256": "2f6e639fe9a00f32520ab4506cc0a5600d983a49d9a1db6851fe1e88a9262b26"
+      "sha256": "c3977cf361a6f34ac62fbc6715b75b8f6e78a656d675a1e3c798cae06fb28ef7"
     },
     {
       "path": "macro/posts/2026-02-17-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "6cc3b6f19ebc7704cad1eb7d0d17a39681ec001cc0c1bf39941e89111effb90a"
+      "sha256": "d02626b65793279fb73320f02492699992301e69bd3b852def408786f60e021b"
     },
     {
       "path": "macro/posts/2026-02-18-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "43b0dcbb138eab830ebbc789fc7eb0784a76481de7b9a64cd796c5dc92eba9aa"
+      "sha256": "e5f8a9816221a97995cbc0bf8c6ff7aebf77b4e1889d25d3f64ddf6716c1f317"
     },
     {
       "path": "macro/posts/2026-02-19-tech-ai-and-crypto-define-the-risk-test.html",
-      "sha256": "632c9cdab9a06e3c4b8b343e6ffcbf2b4f716a7bf0a9b731a3b112a5b7135333"
+      "sha256": "8a8311a2fe275d64f501f9c46819b1832d8b4dfb54e412edbdb769920a37e750"
     },
     {
       "path": "macro/posts/2026-02-23-commodity-signals-split-the-macro-tape.html",
-      "sha256": "0cdb2612db4ae952dbf4a9fd83090be1e66a46d5a2ad36084d371d86cfb0ff8b"
+      "sha256": "887ab3a63a76af2e2aef55530ba0f359d8eccc82fd10924cb763e6a99bdb5313"
     },
     {
       "path": "macro/posts/2026-02-24-commodity-signals-split-the-macro-tape.html",
-      "sha256": "6a1d08313871219a9bbb08e87c80447c634f7e2d6980d50558fe0d9882d99908"
+      "sha256": "0bf209550cd7a5de0b534f767f1a3c95836a7c28247877eb1af78858f342459b"
     },
     {
       "path": "macro/posts/2026-02-25-commodity-signals-split-the-macro-tape.html",
-      "sha256": "e07d3fbb0a0fa256105bae42a59a6a7543fd1cccb7b477c8e16f8fc1d1789492"
+      "sha256": "e5de6328c273be3e42397c6572c5c5b228b903a5d6fbcf94fef37ad3e1b5243f"
     },
     {
       "path": "macro/posts/2026-02-26-commodity-signals-split-the-macro-tape.html",
-      "sha256": "689a84297b2f40feb3442ba41ae603a691c444b5ef6ff7b9876dff1f341476ff"
+      "sha256": "abd894a938cc4cf771e19c72451a3c4d24dccba5bc0f516b9a25f300c1c88b8a"
     },
     {
       "path": "macro/posts/2026-02-27-rates-credit-and-metals-miners-define-the-risk-test.html",
-      "sha256": "618f44d061384d1d1535572ec18202d593764ca6a18f36336dd2c8f3c962d679"
+      "sha256": "da70084df5cd8cf2910e30b4793cd91c1bf21425e5963c48d9c774f480d13346"
     },
     {
       "path": "macro/posts/2026-03-03-commodity-strength-broadens-the-risk-tape.html",
-      "sha256": "d1af6838a24613d549bfc7ea25866decd55a666cdb1b1bb24d21ca5a4555cb24"
+      "sha256": "188abd6e29aa039f5313e77666eb6e00bfdaa3068ac2ec177875f2502f22ec53"
     },
     {
       "path": "macro/posts/2026-03-04-commodity-strength-broadens-the-risk-tape.html",
-      "sha256": "eff550c5349972488eceaa3585d083871cec4cb0eaea0fe968c7c1ee9f4a8272"
+      "sha256": "c7aaff7da1d2e20df785c35e1e5e2f55d055932d08e1e93fd01c44bd2eccb351"
     },
     {
       "path": "macro/posts/2026-03-06-commodity-signals-split-the-macro-tape.html",
-      "sha256": "506e303c2b2d8bc70aca47861210f4fd3107f1ba5e51706bd494709aabd186c3"
+      "sha256": "7fbf89cacd68eb3c26d009a7a029f3d6ddde11364feb587c3c5170fb84aa9301"
     },
     {
       "path": "macro/posts/2026-03-10-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "226a5c39b47c956129efc5f9c2f5d3582b5e99d05d8de50f1900d781010e1885"
+      "sha256": "53847b9f166b3087f8527ab07f2a54fb5cf935f3bb14b9a8636d6b9c8bfc6857"
     },
     {
       "path": "macro/posts/2026-03-11-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "2797091ec895c89a1a2211810a88129295777006b16ac412bab8d43f11a88553"
+      "sha256": "4859c80d4ee5a49e03272462e77234ca25de4506a57d622e3d1bceae452b3cb2"
     },
     {
       "path": "macro/posts/2026-03-12-commodity-signals-split-the-macro-tape.html",
-      "sha256": "7853b87f778b2b8840596f9cf143809a5778846239a3ed22dc6f9eb563bb18b5"
+      "sha256": "92e7728193e9f3eae30106bee8bc929b4b4a13c21ea9e86e707f434524d91f6c"
     },
     {
       "path": "macro/posts/2026-03-13-commodity-strength-broadens-the-risk-tape.html",
-      "sha256": "8df6be5b7f43ba63a693ea17ac262cc414b3e4caee69578c66f252473cf649a7"
+      "sha256": "3eef28f061e1f2d5720c51455bdad8c18a26b08faf94daa90ff88f07176fdc82"
     },
     {
       "path": "macro/posts/2026-03-17-commodity-signals-split-the-macro-tape.html",
-      "sha256": "58ee8813ed027ac7bb427cd211c8a7c1ad6035f0bfa61860662552079c9b91e9"
+      "sha256": "8e466ac7047cd53989e7b6b91e5b87de32a222b8523226f54466b83a6792ab1b"
     },
     {
       "path": "macro/posts/2026-03-19-commodity-signals-split-the-macro-tape.html",
-      "sha256": "bab3a0dc9871634a67249c37150f4f5d3a1ed3006d6edd52cd1e9d472a9c4acd"
+      "sha256": "284573823196020dd5bb1ce6dc8dd95a4a84c26ac8c6e7229ffceec544257b26"
     },
     {
       "path": "macro/posts/2026-03-20-commodity-signals-split-the-macro-tape.html",
-      "sha256": "af8d98f970405769f4eb71229241d6a0eeba4205fcd008512874276d0bd63fe5"
+      "sha256": "54de53c786c5a83ac951766c6c8b9a72cc5df6de6557ce80caecedaf10ba1429"
     },
     {
       "path": "macro/posts/2026-03-25-commodity-signals-split-the-macro-tape.html",
-      "sha256": "1d6f462590b5f49617b8dd11a0208150104fe40a9758d4f6c2e140dcd1e09643"
+      "sha256": "b683e70f1326b113790983465db72fe9207b0483e3cda466878c92e2c3a738d1"
     },
     {
       "path": "macro/posts/2026-03-26-volatility-keeps-the-tape-on-trial.html",
-      "sha256": "86b9cead3f50eb73409cc43412a5e6c4dc2d7ed095333d15214a75e95cb0e0b2"
+      "sha256": "ec3a5dbb296bcc956668066def65f3c8b02208ae864bc2d667534b2421ed9303"
     },
     {
       "path": "macro/posts/2026-03-27-volatility-keeps-the-tape-on-trial.html",
-      "sha256": "ada21e5dfeaaa6a947a81bec18a9ff7ffc01bc57668692271b921daf29a2e8f0"
+      "sha256": "10510b99671332170e9d256970184fd8925f664251ea93c1e9e4d1fe706a73b6"
     },
     {
       "path": "macro/posts/2026-03-30-volatility-leadership-tests-a-broader-advance.html",
-      "sha256": "c49c95a7d65c4c839afa66236ac7f659cf0c1ca8a843648dca100b8f3b00c75d"
+      "sha256": "b8222bf1ec4adcc90e81c3afe791fe44796561c5ce6b39079f881a5618ec5f16"
     },
     {
       "path": "macro/posts/2026-04-01-commodity-pressure-tightens-the-risk-map.html",
-      "sha256": "0aa177b8474cab8dffeec35bddb328d620842964bfd4727c4af267d4f8453df2"
+      "sha256": "d27fb34badc712aee52654f43c433121b4e873f63c3753b473737869ae9afd1b"
     },
     {
       "path": "macro/posts/2026-04-07-volatility-keeps-the-tape-on-trial.html",
-      "sha256": "552e02fe208b04e9af543511bdf59b3bdac7a6ecc23b9aa342c563011ced49e6"
+      "sha256": "b805a561fb144550d1c434aff1e614a635d4fd12215ba8e00b1e47779c4cfe43"
     },
     {
       "path": "macro/posts/2026-04-08-commodity-signals-split-the-macro-tape.html",
-      "sha256": "11506ad9681c95218f314a90144cccfa13bb86ef8b99fbf3b035c0d77e564dca"
+      "sha256": "836d0b3ee838f766e966046123b7bbee202e030d2dccf0a2e60e8827abb1a169"
     },
     {
       "path": "macro/posts/2026-04-09-commodity-signals-split-the-macro-tape.html",
-      "sha256": "1716db2596b97fdae135fd4b7810b03ba322a48a453e723190797544c6c05f2c"
+      "sha256": "0b2ba2474a28e142b90b8eb64a68686df68b22f2dcb0cc775c12c52cf827eba5"
     },
     {
       "path": "macro/posts/2026-04-10-tech-leadership-reopens-the-risk-window.html",
-      "sha256": "81ef973eceddc91068344e7458d2d3cdb196b46513a5c692876c790d90286722"
+      "sha256": "dc72ede9dd0e1ccc8139ec781bc5a111abe400a477c41c7c3d485120bcd0802d"
     },
     {
       "path": "macro/posts/2026-04-13-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "92f0fa98cb58057b87de6cb9017c2f9a2e6e6cd672a235a66c0d93b12488902f"
+      "sha256": "05c3fe1bd59091a624024a0fe5f75ecaffd4ea3cd710ff7edbbd47a2924b4d3e"
     },
     {
       "path": "macro/posts/2026-04-14-commodity-signals-split-the-macro-tape.html",
-      "sha256": "c38db2fa5fc1cea9fea0c08050b7fbceee504c575a4b2dc713f0fc6c7a7bf3ce"
+      "sha256": "a84178f8c356f48d8320de96258eb2a8116ebdbbb3d516b5509961e1db8e8a4e"
     },
     {
       "path": "macro/posts/2026-04-15-commodity-pressure-tightens-the-risk-map.html",
-      "sha256": "b71fb08bfe029a244fef4223bfd15f209cb6d7eff041969f0c1dcbdc13d55e0f"
+      "sha256": "7ab0e8ec1db9412ada0c6e33cf7f0063753a0d02fd6cfa9736894a5e5ab034c6"
     },
     {
       "path": "macro/posts/2026-04-20-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "a9b34a68fc3e30699336037e6d43939701789cc23c2a19364636cd6f2f484195"
+      "sha256": "2c8850166cd3e766edf34383c31808556867dd0bbd1b6d38ac0ef921b8182ad9"
     },
     {
       "path": "macro/posts/2026-04-21-commodity-signals-split-the-macro-tape.html",
-      "sha256": "d8355b19cd9bb1a18ebec5875bc502c89b377d50ce369940f56216092a5eb224"
+      "sha256": "12352942a13f9561f2111f6c85a8245261759d9254c9b6771099a94842d092a9"
     },
     {
       "path": "macro/posts/2026-04-22-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "dad10e5342512f4e459e99acb551ce835d569c53486a3ed73d2a3bf8e5c3d3d7"
+      "sha256": "c9185837d2813ae6bd2a58d5e5b80732136f16248f3bd32f9c82ea5f2b566e18"
     },
     {
       "path": "macro/posts/2026-04-23-tech-leadership-reopens-the-risk-window.html",
-      "sha256": "b265e66b779d75cbd74b895c4a458d28af35a88b207e86c6fd58a621b34ad55a"
+      "sha256": "b9de8219362e4c87e130cb77b7b427c35c1fa42d355592a3cfb33d42d7f395eb"
     },
     {
       "path": "macro/posts/2026-04-24-volatility-keeps-the-tape-on-trial.html",
-      "sha256": "125a251557295707fdc8b124e58fe32019aa2bd127a64db246353865f721e6ec"
+      "sha256": "e74fcf065a544728c9ba05647cc5d315103fee523e583a37899c1a259dd48a7b"
     },
     {
       "path": "macro/posts/2026-04-27-commodity-signals-split-the-macro-tape.html",
-      "sha256": "7f479e06abc1e834dac5ee16e39be4862df605c0ebae012d1f9ab0af9cedabc3"
+      "sha256": "f4478cbc5f0ab5851ef0a7f973a397433bc8de5baf0ce8409636595ca2377cc7"
     },
     {
       "path": "macro/posts/2026-04-28-commodity-pressure-tightens-the-risk-map.html",
-      "sha256": "b67249c2934ff92d15bfc2c3e0d266f05f9decaea14fe6bf39cb8bfc1262eda0"
+      "sha256": "8fcdcfa54d2e72243b91e3ad29c923dc8667a12e739abd8adeb9f1d6969daa8c"
     },
     {
       "path": "macro/posts/2026-04-29-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "fd55c805806bda2ddaeb713143b8c5634db6acf8739009df7d9bb1713b3b5fff"
+      "sha256": "b520f7ffdc0cdd936c32fee3dd102a676703e86de0d98d1ae74a99543ab87d2e"
     },
     {
       "path": "macro/posts/2026-04-30-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "936e9b9370a820f9bf3ab35542b290c23394bc4764bd10e9190fb261e71e649e"
+      "sha256": "aa982d557ce40ac7c7c0187442e4883fcaaa645e46bbb75d6fe11091ca3c18eb"
     },
     {
       "path": "macro/posts/2026-05-01-tech-ai-and-energy-define-the-risk-test.html",
-      "sha256": "e90ff0e2abf83d5eccaa0a7c4fa55ffa09c215155c07e7b4d94388ef55dd52ef"
+      "sha256": "fd1a9b979dbf7ff5d56e29d92d9086a6f4b2eced1ffcd19fc8947c4af511815b"
     },
     {
       "path": "macro/posts/2026-05-04-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "5e28f0c1cf88faefb9771ba6578b4214b77128abe567ba69296ddc844699eff4"
+      "sha256": "6121bcda9d71e8ce71902c81ebccbe43f1149204faceb6b45adb9063d73642a9"
     },
     {
       "path": "macro/posts/2026-05-05-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "128eca4290df6ae18f715d32c8f402e0fa0b0f8bc5517d9f6a0efdacf9d1b8cc"
+      "sha256": "0f0bef1accba0468f6f6b6c66ebd00970582696c56b911f9a44cef9dd99ab98c"
     },
     {
       "path": "macro/posts/2026-05-06-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "ccd6dd3aeb570ada6177f8d8d793b17e9554d0b1d47b7e0443641a0aad3fb52f"
+      "sha256": "6f27d49d2c14e3f795be6bfda6da5884100f04de603e2e8f96e6e1bbb793d1bd"
     },
     {
       "path": "macro/posts/2026-05-07-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "627439f75569d224de14e9af22086d8642d5926f888bb15aa6a2eded2e102180"
+      "sha256": "3341cc86c78a4505660db9f777568eb436956045603bb4ec462c6ce9ab59428c"
     },
     {
       "path": "macro/posts/2026-05-08-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "b62fbe4977ca949a0019c9b8b67d1fca7cf55783307d7b629e0a6b3651fdf7a3"
+      "sha256": "4a47a5defee80b979a0febd9eb86592bb8919b2f762882561b12f56e2abdcd01"
     },
     {
       "path": "macro/posts/2026-05-11-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "85d7405ec5d614522356c99fb4aa0357888828b0e61b600cbe020d4493b6639e"
+      "sha256": "393ae569836dfbb7c2966b8523d347facb463697ab84e256539ebe05a287d534"
     },
     {
       "path": "macro/posts/2026-05-12-crypto-and-metals-miners-define-the-risk-test.html",
-      "sha256": "7328129f37faae579e3048f232525ed9c5875ce5f3152e1229dde5e3709c92f1"
+      "sha256": "865b2d1a7de85de1f7bfe2bd5e183b844f34b574cf418989982d2151789b7962"
     },
     {
       "path": "macro/posts/2026-05-13-dollar-fx-leadership-tests-a-broader-advance.html",
-      "sha256": "53f2834dc1f294c7546aa7f6a6047e94d6ee9594144293195333917d7faae1a9"
+      "sha256": "2e1acb22e40d2bff212729c9cdef8b19fbb21e98f2572e301aa0ed16e7def800"
     },
     {
       "path": "macro/posts/2026-05-14-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "080680157e9a1dedf620b6d3337d356d56329c1570482abd0f07281fbd477ef3"
+      "sha256": "74ea835ae06ecf0a375952c3338acdcee9e3dc5ddd241c7b76c96471dabe0b7e"
     },
     {
       "path": "macro/posts/2026-05-15-rates-credit-and-emerging-markets-define-the-risk-test.html",
-      "sha256": "795b81f493ef0298d97b9d9dc03f7c0c373bcd81b28c3de89b9df123584e2cde"
+      "sha256": "cfd90ea7e7fb68a91401feae1d05883f1605c051ad018050c01bd4000aebed27"
     },
     {
       "path": "macro/posts/2026-05-18-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "d44c50db084aad4d3aafcf2a386408bdcd5c41b5ce3f25f42418f24d26ec4a32"
+      "sha256": "37db97e917ea6be1e5cbb0b7df256f7beaa71ea70f48f3e89f52313e5a156049"
     },
     {
       "path": "macro/posts/2026-05-19-dollar-crosscurrents-test-the-risk-rally.html",
-      "sha256": "932563368b6b9df55e1709d72273dab24df26245ab650017827c591e7795342c"
+      "sha256": "0db2e707a442cfd1694a21a39f8f5be1ba08756a4a58de7f84a7ec5858869477"
     },
     {
       "path": "macro/posts/2026-05-20-commodity-signals-split-the-macro-tape.html",
-      "sha256": "c90d07e64fac938323ba2f767d340855e3e5f1b8bbb407c0d6b96e1dff9a1ce0"
+      "sha256": "2679ebb7372e4d63770d3751807bb9d0a383dabaf9e9f7b7b53f06a778207ae3"
     },
     {
       "path": "macro/posts/2026-05-21-crypto-pressure-puts-risk-on-defense.html",
-      "sha256": "976aa333eb51981ca3ea26c08d447b18c92d789e25ce17c64666c2f3a86c7148"
+      "sha256": "33c1c2e1da029130fd6620b78b3cb6334fb8405f832f49e1ba7a3b81651a2606"
     },
     {
       "path": "macro/posts/2026-05-22-tech-ai-and-energy-define-the-risk-test.html",
-      "sha256": "9930ff3fe7becb7550445b807896d8a9975e7c02875ab43a00785c97c1b2be20"
+      "sha256": "9399592ec1d971756281a0f09cda5c24714b7711b031a3f9dcfef7612898532e"
     },
     {
       "path": "macro/posts/2026-05-26-crypto-and-energy-define-the-risk-test.html",
-      "sha256": "220b8f0baf5cc3cf57f757ba00ce404942c098327aa417da34fc25c47e451171"
+      "sha256": "ad5d2282df5e1936b2d24dcff465dc8f8f96f53c7d59873e341565664feb01da"
     },
     {
       "path": "macro/posts/2026-05-27-dollar-and-volatility-keep-risk-defensive.html",
-      "sha256": "5401efd52adaa44fb9196f3040223189440c2581f91ffea7624f540e918fe7fb"
+      "sha256": "c79382a337f78fe13cd7323092fb5648499a1c52d6405fd623ffc04c309b71af"
     },
     {
       "path": "macro/posts/2026-05-28-commodity-pressure-tightens-the-risk-map.html",
-      "sha256": "d18c36f6b8218b4e954629b6d20cf63af8923a64a1b352f47c63102f7ff49c9a"
+      "sha256": "1c0f2589370179f8ff7edc75917c4a8849d69cbee492c0b3a77a086148949880"
     },
     {
       "path": "macro/posts/2026-05-29-commodity-pressure-tightens-the-risk-map.html",
-      "sha256": "998567efe991fd29a6fa788acd498feb878cee289d588ee6025096f29b119a2a"
+      "sha256": "346690697582b0970079fa221a5a32a7c4805d3b5d96e5dea14fb47e3aac0d85"
     },
     {
       "path": "macro/posts/2026-06-01-dollar-crossroads-selective-risk.html",
-      "sha256": "4993ca10a0d3f446482fc4781d52f10a7adcfa03824b75b3c7be05778f545b06"
+      "sha256": "2f75df3c800a0fb6c737cdee1bca11e4e90ea6cc4bba932e8b05524726666f7a"
     },
     {
       "path": "macro/posts/2026-06-02-commodity-strength-broadens-the-risk-tape.html",
-      "sha256": "1760960f3ed3383a012f1953239bde8d74060968f89c580ba03bd16eac4ff48a"
+      "sha256": "c6d1083d52797beb2cbc83d1ac5208d6abb4710a0193b76a015c245da47080f6"
     },
     {
       "path": "macro/posts/2026-06-03-commodity-signals-split-the-macro-tape.html",
-      "sha256": "1e3075f0b18051f517274c6570eb94fa61c34cf3c9657b36c127bf812d89db08"
+      "sha256": "7608bf3b32af1c1a51bff6e501b1873a029c190115f4b819d764ab0c98baa2de"
     },
     {
       "path": "macro/posts/2026-06-04-rate-relief-broadens-risk.html",
-      "sha256": "0f4855b6a4f948e92a507de6ef6525f1b8f0b543fef4647771a9e4002bd71481"
+      "sha256": "0cc777ddb563270ce04a3f70ff2343a1bc2d913f2faefc55675015805cd11e1b"
     },
     {
       "path": "macro/posts/2026-06-05-risk-curve-defensive-transition.html",
-      "sha256": "747fadc6fd329cf8114458ea672e443ef555314f076c0d85eff27700046087f7"
+      "sha256": "bee7ab580e90d95e39e36df0ffbebea10ea0ecb293b128c0b9ef6ae1dce067c5"
     },
     {
       "path": "macro/posts/2026-06-08.html",
-      "sha256": "2ab7851253168a268427b6639782a3cc0db66f36fd8818d21572d24f3a084bce"
+      "sha256": "2ccb1bb8bdbd7820356f758164ce3ae0bd3a0f99b254053ac133cddc7f98d186"
     },
     {
       "path": "macro/posts/2026-06-09-emerging-markets-pressure-puts-risk-on-defense.html",
-      "sha256": "86c481d331c71fb44304894b6549dccab6ce96d0600c5448efe333116dd9ec6c"
+      "sha256": "1285679cd24e54fbc9591c9221feed6a9524e48dc29c2e137ee970d3d994e62f"
     },
     {
       "path": "macro/posts/2026-06-10-parabolic-risk-enters-a-waterfall-test.html",
-      "sha256": "d918dfa13394ae1014cc5eab235c0600354c994ecfa033d00722350afc170503"
+      "sha256": "e02e9bc7a35130f15e1fc3e516be090c912b3eecd2eb5509ab2fb850bcb784ab"
     },
     {
       "path": "macro/posts/2026-06-11-headline-whipsaw-traps-the-middle-trade.html",
-      "sha256": "81ea420985fc6ebbb44a6bde7f96f8352d929a9f14710138ac1bcf3a725d56c7"
+      "sha256": "cabad6463e4aa45f525c63cdcfe30a1ad93152373f375a6bd5d86ac781a3a799"
     },
     {
       "path": "macro/posts/2026-06-12.html",
-      "sha256": "d1115823f72dd77c98065a473f448f91bd6cf29e1b17fbd0cd999daad373d916"
+      "sha256": "8cf358506e974ab943dd0d2c01e97fc7756484f32d73b2b160db2ee6b736d2fb"
     },
     {
       "path": "macro/posts/2026-06-14.html",
-      "sha256": "16a88f07c664eff3b5a25b46b90d27df851796a55de6f77e513d5db05721edde"
+      "sha256": "6e47637d952a677c75d83a1134ea8dbbfa07d8ec572472c512d55eb75500e4de"
     },
     {
       "path": "macro/posts/2026-06-15.html",
-      "sha256": "e50c81959b13a699b0e509bb0f916ea16a5b6cb144c871b34c015c5fbc420675"
+      "sha256": "9e072f4e6a078b4e7b54dc236996a30089afdf2f63938fff3bff081f527510de"
     },
     {
       "path": "macro/posts/2026-06-16.html",
-      "sha256": "bed27cb64050ce945d84f51e99f5444d886ba3c77c81bc7979854f1d29fa06e9"
+      "sha256": "3c215cd883585ef8b83998620b7899508b9cd005d80c00a496d088e32d16e75f"
     },
     {
       "path": "macro/posts/2026-06-17.html",
-      "sha256": "58ef5a2c5c0fdf725c3688b48c632841bd3726b74484f9220218684eff3689e0"
+      "sha256": "af1c5f47aacb9f6cbe47a4803f37f03dd4fdfa50ed954a451a569519a4494843"
     },
     {
       "path": "macro/posts/2026-06-19.html",
-      "sha256": "863775516a43257a1e4365c1053e339397146154cf91b81c006b26368a5657bf"
+      "sha256": "ac21be64df6870f4adf0c9cbe48cd3749bb1a498e6b0931cfa3a355fdf63fc32"
     },
     {
       "path": "macro/posts/2026-06-22-dollar-and-semis-put-risk-on-trial.html",
-      "sha256": "e0c4ce82aca93a7f4f1897e1534494c6fb2c524cc06d1c484bad8fbfc6e660cd"
+      "sha256": "e693322226124d583600da1f29a1f512bd313345c7cc5f54f54f5107e39cff4e"
     },
     {
       "path": "macro/posts/2026-06-23-dollar-breakout-tests-the-last-tech-bid.html",
-      "sha256": "ad3e4daae76f4abf4ddd682ef97cb3f306cbbc3ebf581cf03491ac932d327543"
+      "sha256": "3d2fa536c9ddfc0ab910c6306db989cce92201705ff63e90783a903b026c4fbd"
     },
     {
       "path": "macro/posts/2026-06-24-micron-rescue-leaves-breadth-on-trial.html",
-      "sha256": "a5ad1be0c416704d0ffa1f48101b5ac2dc88010ba65965ee6861494830e95823"
+      "sha256": "cfb3c3a0ecc8502769f8f02093c2662eca5bbcd73ba1317f6e749c6d4f3e46d6"
     },
     {
       "path": "macro/posts/2026-06-25-oil-reflation-tests-the-ai-capex-bubble.html",
-      "sha256": "cbbea74a16bd23b2cc268b4fae9bdabef22fd3579844179bf71c2e894d923fc0"
+      "sha256": "230f27a311d2d66f676438bed570732e8c127ae411c9f792a36175c4bb09ed80"
     },
     {
       "path": "macro/posts/2026-06-26-ai-capex-strain-meets-oil-reflation-risk.html",
-      "sha256": "91cc3301feef38e6e9dae4241152a9d6934cfa2b230a34f9f942a96129d4a945"
+      "sha256": "8265f67ba752c9eaa81cc8a71eb4ad8615d7bd7116b21bf6dc6491632f60128f"
     },
     {
       "path": "macro/posts/2026-06-29-holiday-melt-up-meets-oil-and-yen-stress.html",
-      "sha256": "29b96f3c740415938a66da014e0f94df4e57c9dae525ea55422e9a25a75d8dab"
+      "sha256": "171226faa8c3c5f354e2cd5b5daf2a71109b13080ed99e8ef40e481fc7486740"
     },
     {
       "path": "macro/posts/2026-06-30-oil-yen-and-vix-put-squeeze-tape-on-trial.html",
-      "sha256": "067c1896446e1c5705d6b4e10ccffa2ce94e08eb20d9760528039ff7425b2ee5"
+      "sha256": "6a38ea7922d09f7cd27d33eafdafc6a5591f02742f83e8a3759f8b2f23efb234"
     },
     {
       "path": "macro/posts/2026-07-01-ai-rotation-fails-the-fed-liquidity-test.html",
-      "sha256": "8a11d47b18fe0e043472913d8456d69e81b408947117cb3b0d47cc5971023456"
+      "sha256": "b02ed3c195250d8ba5d3f82b1a1ed781d32dd1874489cad894f3ef701a202b69"
     },
     {
       "path": "macro/posts/2026-07-05-ai-capacity-crack-dollar-oil-pivot.html",
-      "sha256": "b34841ba44022c1ed4f943292de01e195da3c49850f1e1a26360cba055887d66"
+      "sha256": "8968a4d44b5bf0a9f5c1c58e580ff74ecb0c0c91269529dc0d540143a4ca10f8"
     },
     {
       "path": "macro/posts/2026-07-07-oil-shock-risk-tightens-the-tape.html",
-      "sha256": "d013d6f5b08cbfa218a38533d417fa93448d69817bf37140cfcc757bc01a07b3"
+      "sha256": "bb672051754486d6378603e7830bd2ce35f5493e7bcb00a7254198ab77382c54"
     },
     {
       "path": "macro/posts/2026-07-08-oil-rates-and-dollar-tighten-risk.html",
-      "sha256": "cfae833955c54f7b9d423af5f419029ce132632347069c0c445ea33c2ffd24eb"
+      "sha256": "39cc5ac362607ee086e98b99388c555e674810baa747f2aceaa48b0ebad3116b"
     },
     {
       "path": "macro/posts/2026-07-10.html",
-      "sha256": "c9ffde69fe8fb9c8bcd757bf7c70f3a7e006dd50ffe30a23409193caf8717628"
+      "sha256": "f35c460e34c2c212d39737ba0b960ea8debb9cfbc67e824c3781d959f41c0b6d"
     },
     {
       "path": "macro/posts/2026-07-13.html",
-      "sha256": "1ccd5cb9a2e4fd1457967d21e9e7832232b4d9ab8d9c259e489a2035c6f9c48b"
+      "sha256": "c4ab01e921f1d487075635d5ff964659a69c7953cfe1b60aa926848caed4694d"
     },
     {
       "path": "macro/posts/2026-07-14.html",
-      "sha256": "e7e1442d2df135a7b31b4adb0a0ffa2becfbcc94adce7bd727e3fbc878ca1428"
+      "sha256": "ec0da1084d0e8bd71461b7ca570cd3d0470547b6964ab3d3508f6ab8fc1af88a"
     },
     {
       "path": "macro/posts/2026-07-15.html",
-      "sha256": "de02400d832eaeb74476f4bd8beafad48529528167140d24fe62d43da2ff2141"
+      "sha256": "ff57c1396df54322d531a530dc03c8f34296313099c21e532aedd291d30b3be4"
     },
     {
       "path": "macro/posts/2026-07-16.html",
-      "sha256": "71db6f51fcb1e078fb0425a4a5ed7fbcf29f296d52d58d67c4897083ffc6030f"
+      "sha256": "4471e21f03b4571292a946ec97441588a6b0086c02f43e7cf1e8ac63691563e0"
     },
     {
       "path": "macro/posts/2026-07-17.html",
-      "sha256": "24de3a80851eb1a1094dee8d1d82c38da553ada42444f88c91ec248e91c4fcd3"
+      "sha256": "e5a0af8823da43e7d866ce0cccb873801d08b48b116c589e12f5f60f8b6d5494"
     },
     {
       "path": "macro/posts/2026-07-20.html",
-      "sha256": "e1d41831933a63081f074acc7715fa6cad83f9a2d2f2049a12a97132dd29b7c5"
+      "sha256": "c5423586f2c14076e25a279376711327d0f2869063b0e6650ba6498f6dbda372"
     },
     {
       "path": "macro/posts/2026-07-21.html",
-      "sha256": "a42493d16760d56563ace58555c4d03b109db5653754badcc735df390835a55f"
+      "sha256": "923f9c98796f99a3ed916a83da3192158441a4b66e3f2553d1f6f91ec6ac6648"
     },
     {
       "path": "macro/posts/2026-07-22.html",
-      "sha256": "5fb5a95e57c9388b99ad783209c9244985b32b7659a089e45f87f3f66796f585"
+      "sha256": "1609cd91ee41c533590b53e024800dd256c73bc58a006a149187baa6c2af7664"
     },
     {
       "path": "macro/posts/2026-07-23.html",
-      "sha256": "c93370a4b8af3cd4bf6f13401185c33e93b8c94a863bf46dc4e4540134225b22"
+      "sha256": "faa6ab7b7a560dd1a9b24a6b8ba52b574b3a9debb36205dbb303113c9f73fd37"
     },
     {
       "path": "macro/posts/2026-07-24.html",
-      "sha256": "9b09bc787c84ad4a3ebd2f92c0ce103e873849b2f03bc044c2b6d0182bbdb5f4"
+      "sha256": "4e3169d2495f4908adf28c0a4b92286e90416c44efd69f00c3dbd8d5e1eb9065"
     },
     {
       "path": "macro/posts/2026-07-27.html",
-      "sha256": "b513bae74825dfdb90b526ecc93ad4a6c564e84d175da700d46dc1a4f439f95e"
+      "sha256": "7f7cf2b75defdb31154c1e78daf2fd72607c49ef270c86386da58e3be2f10956"
     },
     {
       "path": "macro/posts/2026-07-28.html",
-      "sha256": "c8b187574daa13e5fed5638d18ebf4c8ad74738533ebded08e1c38ddd493420d"
+      "sha256": "0ee0f7fff9f7d1cfd17cba9f8d450e00e8df8bdbe0b34c3257d7ab4208f589fe"
     },
     {
       "path": "macro/posts/2026-07-29.html",
-      "sha256": "91ba3dbe2e1bdd89fd0e193434cce90195f11aa9f528be21195b20358ff0fc51"
+      "sha256": "976a4f3155c54b27a3c7522c788329a249a20b3de8300eda20022606e05a85bc"
     },
     {
       "path": "macro/posts/2026-07-30.html",
-      "sha256": "95c9a24ee88f3a3e64546d504ea26ef6e9618f3cab73a1491e3019d6294a2fb4"
+      "sha256": "f3a9ad1039588ed565464004be05a110e08a656a02d5d23246ad60d1e1eadc9e"
     },
     {
       "path": "macro/posts/2026-07-31.html",
-      "sha256": "fcbe3c6e159f2f0b4fd63b84f4c5008aea6c18e3844bd2ab3e2b7d2bf3d3cf2d"
+      "sha256": "f3074990c862eed3d8901ec7ecdf77995547f780953f63a2dce525535553efaa"
     },
     {
       "path": "macro/posts/2026-08-03.html",
-      "sha256": "a7a3feeab68a0099880521c7f9cde1ab3241c232c5c4cdc99ba1754f9c10792c"
+      "sha256": "18023f1f609078f7ff02e92733b49c4f85c415c15233105b48b3460b1d4ca10c"
     },
     {
       "path": "macro/posts/2026-08-04.html",
-      "sha256": "37cc36a26e46f4399776414a6d02172bca232f51fb6a4155f4b95686b19b9228"
+      "sha256": "f79607d9a1787945987feddf5563dc2c240c8d541b9aca05c085ab621445ec4f"
     },
     {
       "path": "macro/posts/2026-08-05.html",
-      "sha256": "b342d38b68bbc8f82ee51a6ba389b74ed6d95278f6980dfbded3385c90116f71"
+      "sha256": "aafc8fc06ebaac055bc289581b6eb1bd9ed8dbf54a85eb6ffd047f354b85131c"
     },
     {
       "path": "macro/posts/2026-08-06.html",
-      "sha256": "4b5d1240e057cdfb5a6bdd011a23b3de0370188bf2d5480b7e194746adf0c375"
+      "sha256": "e0039d733025bfba2d681fa379fa2f6c566e8ac751b71716665a107f658f7720"
     },
     {
       "path": "macro/posts/2026-08-07.html",
-      "sha256": "b0b2b7cd288473af76842ddb8fe5a9e5ed25ceaeae0d6511f6990683374686ea"
+      "sha256": "27765ac303059f736bfe9a8ce711d4d8d5b5b87eb76320e16cb77f7eedd60299"
     },
     {
       "path": "macro/posts/2026-08-10.html",
-      "sha256": "6b0409d830a30140f4032def22fd9ce614b6bcd1cc24ed1d956d4b999d5eb828"
+      "sha256": "3008a1c85bbb0adc71afe6142d56fb844ec3c7d954112117f775871fb0dd9d36"
     },
     {
       "path": "macro/posts/2026-08-11.html",
-      "sha256": "66305ba5eaaf84c2c300df33cab874604b645788b512067a0f54c2681cd42248"
+      "sha256": "b9b75dd2e9c75c7afadcd66f1270408b7ed73fee514608eddd08dcda37e0fe62"
     },
     {
       "path": "macro/posts/2026-08-12.html",
-      "sha256": "14689655d24aa9bbe0a9ccd598572e96732f308da43b504bfa89fd0c4b548ba0"
+      "sha256": "ff7980beca32228b33305009c8dfed9c4ef33c970d5c3666e27a360fc4c58b9b"
     },
     {
       "path": "macro/posts/2026-08-13.html",
-      "sha256": "ff2c55336c370b13ce4cb036830217c3b6a00dedc82984b45accfe89a32bd0a0"
+      "sha256": "f7f3098a1e2b0661d97e61ce2268f31733fc3d279763c7156216cb00bc0e1951"
     },
     {
       "path": "macro/posts/2026-08-14.html",
-      "sha256": "87ff40263e3064ee96879588e895fb5eb79267791376c5980634f3643af8c4a8"
+      "sha256": "bec8b1638e8e5d5133af515c5e270baa4c33804e19d4493d7571801c11faad9f"
     },
     {
       "path": "macro/posts/2026-08-17.html",
-      "sha256": "5acc74197919129bc9f9bf106fe39cfe4e5f3edabd3bb6a0d786ecd964b137e7"
+      "sha256": "821f2594288de7bfdbe08ae4cb1e9f4b1a17f58bdd1865499781df217437a500"
     },
     {
       "path": "macro/posts/2026-08-18.html",
-      "sha256": "924f0b3fc06698b79549c13610c6ba9ee7ccb72ddb3438e2a15deda0eee1ab91"
+      "sha256": "0376012260378713218e029e29567046b191f7df6aff5981224fe13e3a6f8b64"
     },
     {
       "path": "macro/posts/2026-08-19.html",
-      "sha256": "4c8c1b985b3830216857c988e75c4231e70e5a60e7a78c58f9b2b1dd9600d098"
+      "sha256": "448750f9df5d66c591205be9cbfad23a3461b1ceff324b89d93f7dc04ca1fbd2"
     },
     {
       "path": "macro/posts/2026-08-20.html",
-      "sha256": "b49669f59eda12b39f5313a3c10d576b5afbd7b012238e18023382b40dc7803b"
+      "sha256": "b886372725bef5b842c9497fb166214ce68ae45119117d80d6849f1a38ec4490"
     },
     {
       "path": "macro/posts/2026-08-21.html",
-      "sha256": "df58448c19bcf4d1625189f1c24ab6796d8b8d80e3d4a1866af22c808562a18d"
+      "sha256": "f3a2c972c4d495b970fe1970f14831eb0e418a48121323425b5de03b66b44c0f"
     },
     {
       "path": "macro/posts/2026-08-24.html",
-      "sha256": "474daace6c6d7c0855ec12b706f5ce266ebc2e4aec9d33f5a2518ac54e0dee55"
+      "sha256": "1fb09d4f540a044f9c45e649bfb3d67eaa36f5c6fd87343435d47fd3ee641120"
     },
     {
       "path": "macro/posts/2026-08-25.html",
-      "sha256": "443037acfcd25dd230c6f60e119eeb637ed0e8d194483790f6b8bb1d8d60e763"
+      "sha256": "fc154c8f24edb5f6b7375c8fbae6fc41f0d8e866da5ad3b50f23587ebce3ef21"
     },
     {
       "path": "macro/posts/2026-08-26.html",
-      "sha256": "b797b0ce043ec7f031ace79f267e58e415f6d4331eeef2a293116d8f1460a159"
+      "sha256": "6c18a92793ebc05e6dcb0fa61eca2e514214729d30bbafaaf217d7fc726c6627"
     },
     {
       "path": "macro/posts/2026-08-27.html",
-      "sha256": "8a1cf9ae75176d88d6a60dfebb0e92a6d3eb01a32c93e03f83533e2b662d8694"
+      "sha256": "9c0fdf36da6ff4c7d0ce1d53c331fa97155b5f45b2fd1817ecfbda85ee7a0272"
     },
     {
       "path": "macro/posts/2026-08-28.html",
-      "sha256": "5294a8f9f31101a28f92855e4d4b5a6d03b1315ec195b4c01ef731150701dfd8"
+      "sha256": "0d1fe3edbfc6eeb2286a29e11ebc4c577b6220490d3ffebac65cc10761c75468"
     },
     {
       "path": "macro/posts/2026-08-31.html",
-      "sha256": "640971d07ff9f77aeb20678781a878e7f8a67acb74ab88f37da1637bbea674f0"
+      "sha256": "426bd0b8845d93f1575cc62668df9be44b5a3dcd849e4bb035921776908577d7"
     },
     {
       "path": "macro/posts/2026-09-01.html",
-      "sha256": "cb87688cdbe9153f37da34165ebfd859394144cd5ba433778626151cd2c89659"
+      "sha256": "900449e5c6a4714cfee8c42e08cf8c8e9c4b7aed093569e139e1c0c02e27564f"
     },
     {
       "path": "macro/posts/2026-09-02.html",
-      "sha256": "c22729bcb508863a577684446361b952e1e2853cf90148fd15ec8d68eae2449d"
+      "sha256": "63011e088cc98c4e6c222f78b276e54b5448a0f7eef206c20d6802e455ec7fd3"
     },
     {
       "path": "macro/posts/2026-09-03.html",
-      "sha256": "6491a5955a144a782e1cea2d9a10d329d52357f0b1e7ef772ff9de18197a7e5d"
+      "sha256": "2f65ce195443cfa0c2f4285af0a3c231ce0f90dfaa5ae233120ff3e9fd15870d"
     },
     {
       "path": "macro/posts/2026-09-04.html",
-      "sha256": "9e3282066dcba2f9cad24dbc7394c6548a898617470cfd7ed673276f6e919e13"
+      "sha256": "7c0dfeb972259f3be51b000d0fb1c58d0182481e501f7b5cd55b941a70fa4b00"
     },
     {
       "path": "macro/posts/2026-09-08.html",
-      "sha256": "343d9c12bee9995af2d5feee346a29cbf880fd2d611cf601e293f91b9b6494a0"
+      "sha256": "579f2ea18ff60cf4c1eaa8d83830db205d2b65d65399c98bcf1add4791a48a53"
     },
     {
       "path": "macro/posts/2026-09-09.html",
-      "sha256": "a4be1a44a0b4b6f4e229566caec481ebb500e48016bf017fdae661ec7210c2ab"
+      "sha256": "39530f90bbdb250aa5d9da0c1b728ef45c858878d775523ffcef77caaab1f60e"
     },
     {
       "path": "macro/posts/2026-09-10.html",
-      "sha256": "acc370b3663302700e4c831600cfe2f313e51f25905f862e0b723ba56649b1a1"
+      "sha256": "330e8380e8a6ea2ceff0e6ec1cd44d9e9dfc3e54a998638a5981552476ec4dec"
     },
     {
       "path": "macro/posts/2026-09-11.html",
-      "sha256": "f2eac141156933000fba512b52a6a95b9d4002b479ea026a9a66e7c2c78226ec"
+      "sha256": "9686d0beede013532866044d3b9c5cab4c4b64e52af98342c75b0a49189e77e4"
     },
     {
       "path": "macro/posts/2026-09-14.html",
-      "sha256": "bd97161460e57f904141e944a117db5f823f596fb4db6fa56af0fe8a82fa93e2"
+      "sha256": "52d60ce2f7fe21940fb8a923ae98a4b940d4090fb36bde24192a8b793e7bd366"
     },
     {
       "path": "macro/posts/2026-09-15.html",
-      "sha256": "760ab4c243a364bae1e181d976816d43cfe4ca3c99e9c0a43898708a9870d6db"
+      "sha256": "5d22740e2ada259f37e8ad702cfb79204ce328dd3c502a813a99e9101c17369d"
     },
     {
       "path": "macro/posts/2026-09-16.html",
-      "sha256": "e550d3c21c972f3c4f9fb7caa24cfc35df84bd1549b4dc0769879d67ffb67b48"
+      "sha256": "f71f6793cd9cc81cc67c2f9828cf51420025a19080bbed60799bbbcd6603da84"
     },
     {
       "path": "macro/posts/2026-09-17.html",
-      "sha256": "e63c4170211d64d4447fe8f2d03f582821339865b9927ea78dab5969ed878073"
+      "sha256": "bc957933bab978687cbfbbac287f02b2bf328d6e7c20c637f0e83f0b056dd21a"
     },
     {
       "path": "macro/posts/2026-09-18.html",
-      "sha256": "4938905e6f8cd78fd203cfed94848c5073fd3a2057d055933407d6ab31c0141d"
+      "sha256": "6d52ef0df52207701e7eb1c24aae44a39e3a9b3a5a6fff9d5280b629c27e3a4f"
     },
     {
       "path": "macro/posts/2026-09-21.html",
-      "sha256": "b2cd57bd18ebc7e6d2efa139aed9ccc7b08564cf8ebc3ac16bb4c73d94b7b864"
+      "sha256": "27094e652cb61e8fa326814d33f18d4fe68448536356f6277e43de973f194307"
     },
     {
       "path": "macro/posts/2026-09-22.html",
-      "sha256": "e5ce198bd9e7132b48075864c33d04b7ebabd4b5a3cf2881dd950aaaca036d45"
+      "sha256": "027b68bf274aae18a251b893c55dbdc7da7e9bf9f66eb6ad6eb49211bec61408"
     },
     {
       "path": "macro/posts/2026-09-23.html",
-      "sha256": "356fae604def864fd9fad86ce0b9789d2ad85c64846c8ea10ad9bccdae43e942"
+      "sha256": "6b06bc413ed686f335d65e237e2a4d176f07f871f2960ed95599f68eb27e7689"
     },
     {
       "path": "macro/posts/2026-09-24.html",
-      "sha256": "6ac1f9c24841ae11e27461e93766741474ec5628feeb23907eb03488da2ad897"
+      "sha256": "73cf6a8b3f75c173b63c88f10f4ce5b2c67bce93a54c1560ea4c52fa6d46e59a"
     },
     {
       "path": "macro/posts/2026-09-25.html",
-      "sha256": "32067ce2008dae620ac7fe73d11236239d9cfe7290951ec1e9c5cb2518a3d5ca"
+      "sha256": "e1b6beea4cce372bad49a39590a091420310dce4b9a05651cd109c6199b40d7c"
     },
     {
       "path": "macro/posts/2026-09-28.html",
-      "sha256": "84672a184d0591f970af5f0cdd365a150f8fa2cde178f0aa8dc966d2ee6fbfe5"
+      "sha256": "8b97f6dd7000fccdb391c2625b3763502e3bc560398ca95583f539e162a8de57"
     },
     {
       "path": "macro/posts/2026-09-29.html",
-      "sha256": "d524052d270c4c6472183138ca5fb0b403056b758706a6082700747b13a6e1e4"
+      "sha256": "38c9596edb3c93063620ff24d6fd25bea0766ac7899a52f96db8381f003dbb8b"
     },
     {
       "path": "macro/posts/2026-09-30.html",
-      "sha256": "56f0bb0209e9ab2c7ad6270174894529c978356da92323cab642d1885e0fe841"
+      "sha256": "7028f313cf7c414a3b0bc9137267136d2d71dcd5c572d37d6b378bc83b4c25d9"
     },
     {
       "path": "macro/posts/2026-10-01.html",
-      "sha256": "5b88cf13cc8955aa60ac23ac9675db587b8cd90159e1530947f10fe5fbb0a887"
+      "sha256": "c7de33f2b28445c5103d0cf6f283465c78998cea43563282fff7762743a5b48b"
     },
     {
       "path": "macro/posts/2026-10-02.html",
-      "sha256": "5fa71a3c880d5507c7377229f3f1f6a8deea2af8b02366786db909cbc8539723"
+      "sha256": "b76d1f5e2d50153587940c2396a9ebf0466fcafb6737ebd2d2bd8b06b0a70e55"
     },
     {
       "path": "macro/posts/2026-10-06.html",
-      "sha256": "9433334b3f53b356e035df4039b92e3dd21b9d9424f8995c32d648c6c8f50bb1"
+      "sha256": "3c693e1333e02261664ad4e6ae69f268a7d83fb7742d534d19088b01a4283871"
     },
     {
       "path": "macro/posts/2026-10-08.html",
-      "sha256": "51340891cfa06de7cddc73135674149d446ffc8cdee5477de23e27e8c665319b"
+      "sha256": "d985cba7c771f546565ba2acc742c22f215e8de56344d54e42ad6c4610dd79e8"
     },
     {
       "path": "macro/posts/2026-10-09.html",
-      "sha256": "09a1734fc5c2c01afda198a188ce15aab4f1ad41187c51779c027aca2210c933"
+      "sha256": "d13a9a1fd3d6ea56b83ca52f6ae44a8af03802d398a8d42562f51213b0afe8a6"
     },
     {
       "path": "macro/posts/2026-10-12.html",
-      "sha256": "10443f103bd53f53089a67cafabf8477de198662f51879ef95f7ea888f9a07ac"
+      "sha256": "f43c735cd2c38755cbc3a69d599526306bece91ef97fd7c6e1ea925a46c58286"
     },
     {
       "path": "macro/posts/2026-11-03-ai-demand-liquidity-rotation.html",
-      "sha256": "2bf18a24d9285bd201b518fec9b042ce2a16f1f30dbf66ddc1135b20ec9cb7e9"
+      "sha256": "44f70b83be9c9e0a94c2fc1e53d33f041529b65bf91f872b8bef2955e96b79b5"
     },
     {
       "path": "macro/posts/2026-11-04-broader-relief-split-ai-profit-pool.html",
-      "sha256": "c141afdbe45298f5bf6f3a6b53b5b78519abf77209de9db6dab6406c758bfe1c"
+      "sha256": "da22067cbd33a7c214b7908f8a08ed4a085c27024c090fc372e181c02d0b2f92"
     },
     {
       "path": "macro/posts/2026-11-10-growth-meets-its-financing-bill.html",
-      "sha256": "99f346dd0f3a2c96d3766af1dd093a311d001917b393aab9782c160d349a0a5c"
+      "sha256": "8da1dd2e09e0b1c070b5fe6e25dd562c63170cc403fb439a23d4af4ce27760a9"
     },
     {
       "path": "macro/posts/2026-11-13-rotation-or-retreat.html",
-      "sha256": "2be06cab4008302c95b28910fe344969856a16c31a62ddbf87ad9ad00818ff72"
+      "sha256": "972a10f10058c3fa227c4fc6f438db941706aabe7683057291db130cbd9c3524"
     },
     {
       "path": "macro/posts/2026-11-24-bond-rally-without-risk-relief.html",
-      "sha256": "d7d08798138b19222ef4b5baf21bf5a5646fe61fae31c9f9522fa62f7cbe90e0"
+      "sha256": "0450993769dbad4d21bfcddd5a9dec6cca95660f0477bdd836ac714446d2d3b2"
     },
     {
       "path": "macro/posts/2026-11-30-rebound-without-breadth-confirmation.html",
-      "sha256": "40ff4d2ff2f7cc0a9c24bd77ae0250002120762a39aed64c271cbce4ac50c0fc"
+      "sha256": "f0f453ccfd5520ee8c65effa72f7f3da82984bf993203f299d1992e2525fb25c"
     },
     {
       "path": "macro/posts/2026-12-01-risk-appetite-outpaces-financing-relief.html",
-      "sha256": "d108a0c988a2129f5c1e302ca528f67a0eea1b7dddb13904ecc963ca1b5c6020"
+      "sha256": "f4d4081b54f6385d7d16466ed4116a8fa04b3e76bfa1cf36aafb8cdd0e65dd17"
+    },
+    {
+      "path": "macro/posts/2026-12-14-the-dollar-climbs-as-the-bounce-fails.html",
+      "sha256": "785c3071ff1605e38bf60cbd599abac2ca4bd128d93a860919691fd1a9911c5d"
     },
     {
       "path": "macro/research-rules.html",
-      "sha256": "9d9c675d4f6ed324775968fd54d5b981a84b8fe12073e4f0d2fb2e1638e4c044"
+      "sha256": "877996eca30ee6f5e477cca619b26490f6fde8dfa5b7984256259f4d57247933"
     },
     {
       "path": "macro/research-rules.json",
-      "sha256": "f8741980fd0c3715d262acc8f731c3a90ce9b9a78c152fcb330e73738ab87124"
+      "sha256": "ebaf865b6ef9a6017b2c97c9fdf7690e11ebd8432589573b475cf2d2a73e88a1"
     },
     {
       "path": "posts.json",
-      "sha256": "40bf909ce7301cb1a1911feb4f65d34e447a40cdae2774f14bf0b404b13f9895"
+      "sha256": "c7937f1b209c3e2bc3d136657588df15729debe7cb988b61bafe8dd78f86d4d3"
     },
     {
       "path": "posts/2026-06-02.html",
-      "sha256": "8f39c7cc57d507735b9df5d75d40d1da86bb95802759729c698a16bc79e0bfc4"
+      "sha256": "2f6083f0a8753feff4812e090efd86b3f8ea8acd48c0728995fa0183254c0f18"
     },
     {
       "path": "posts/2026-06-03.html",
-      "sha256": "a2e48c046f0e3870a94188fd16c0a0c76d750cebf14df6f961efc1dcc653206c"
+      "sha256": "279d39e59b389359427f8cd0384351f6c9554e284a56d6957b806eeb8fa7b929"
     },
     {
       "path": "posts/2026-06-04.html",
-      "sha256": "45628600abbfbc133924ae3014e440ec5e1aa82171706a7e9db0871ca18dd342"
+      "sha256": "9b5c6401caa6432525550e611b2e08adacdd1e8394dfbad14ed2db60a1664d63"
     },
     {
       "path": "posts/2026-06-05.html",
-      "sha256": "60788bb3d8053b384cf4c182d1051186d0722f8173bce4cd063a379d0d7a865c"
+      "sha256": "7c65b8edbe21c46250bd37ec1d016eff0896e53776eecc4be21f0bac915e1f98"
     },
     {
       "path": "posts/2026-06-07-sunday-livestream.html",
-      "sha256": "8f6ce6934793d46d57e027a2edf883b5dc166c3d785b2e4065040d40d13f63d4"
+      "sha256": "78cdae2ba6d76003bca2bd57277fe71988f1a380431d75511b4cf4af8efef942"
     },
     {
       "path": "posts/2026-06-08.html",
-      "sha256": "1314220de3cc48c10b002b17a27745f7004ee3321b00fb339073bea09e82b3ab"
+      "sha256": "18e49a022ce148c3d8631fc85783bbccf6271e4332b98fc6f297658248bb9dc9"
     },
     {
       "path": "posts/2026-06-09.html",
-      "sha256": "5ef24e2a90954cd5c6436ad1e81ee7ec9fc572b99d192c31f29fa71bd8ced887"
+      "sha256": "b83258ee1c184c0805d182ab5f3c5345ce2f6a920c9afcb6fe469f51d5cf9eb1"
     },
     {
       "path": "posts/2026-06-10.html",
-      "sha256": "c0da2522e26759e945cd87c6ee23e117281303a1661207eea86f6f62f7207e5c"
+      "sha256": "82df85529b7eebdf24c59ef431617ee2f376341015ec39d35f07122fe9246eaa"
     },
     {
       "path": "posts/2026-06-11.html",
-      "sha256": "1230d9643b16739ee3c6a09ad247776da0a609285fbe2d667242ccb3676486ee"
+      "sha256": "4090a4ade7fc18cc27e97cf91d1f1fdcc84fd8179ddad137219b7aa11f548321"
     },
     {
       "path": "posts/2026-06-12.html",
-      "sha256": "fc171820292cd73532cdedda22f3c23fc98be16bd2296f3335cd8a96cd4b8dc0"
+      "sha256": "3386dba9be4dffcf11f997d3b9cdcf995c1271d05dbe954c36bdc39ac251b3ed"
     },
     {
       "path": "posts/2026-06-15.html",
-      "sha256": "d9d5b56d0151ee0e0f6dc71cb706f1d17bba0d5641aded1a36ba078f365a8a54"
+      "sha256": "aa64cdae6e3bec0f872852cc8f5aac2a8bb1a182c02ad78ce9b85506a4ba8826"
     },
     {
       "path": "posts/2026-06-16.html",
-      "sha256": "2d2498e42b05c8c71002f2673f9a3af73f20e003ca221298b469404a27efc3e3"
+      "sha256": "ef78f55a88832111b7bf46854d97ecab3da1862cb00d2ba0e03d2580d07c0d62"
     },
     {
       "path": "posts/2026-06-17.html",
-      "sha256": "b2585234bf496417d8812cd38e3831278d6055ebfd93837b84003e92afa97e23"
+      "sha256": "20a4a2e0255d469b3ec6bef3d2093e6befe6e793ed490b872ded68ba9d81fc7b"
     },
     {
       "path": "posts/2026-06-19.html",
-      "sha256": "572e9eac7993685d974c1574e4b2b813a187dc46e7621b21a5af8462db35f0ab"
+      "sha256": "94e762d819670bfac15ec26547f900942306ad5200009455bc8a66ba7eaaa481"
     },
     {
       "path": "posts/2026-06-22.html",
-      "sha256": "625ef18445e66d0691c799ac7901c666e17ac525135327ac3f7e94ea55abaa0c"
+      "sha256": "86d14dfeb79c97a1c1414ccdf932808cceedb0ca7d6f8fb4db54bd600c22fdb1"
     },
     {
       "path": "posts/2026-06-23.html",
-      "sha256": "1f053b880e9641db283d8d686ef8dd31a113719a4f41174133caedd683fb3a14"
+      "sha256": "0dfa9161eace83ae6ae8e22f6f16e15d04dcfdd79ab5ac065df4016aa76afab2"
     },
     {
       "path": "posts/2026-06-24.html",
-      "sha256": "569613d5e67c18d7db6ab63428b0ee0066283003931c8cf29f8b255714a938b1"
+      "sha256": "0f2fc093d489d7982bcf65a9f1298fd4899d0580c4956d528289d4f5f46aad9e"
     },
     {
       "path": "posts/2026-06-25.html",
-      "sha256": "f7428179902b020b934f12258be810372005454672fdcb500fb928add3e048ec"
+      "sha256": "dfb22d9e0bdc9278ce0c87b0ca2148bdfd038ba804fc30aed0f222f27e0643be"
     },
     {
       "path": "posts/2026-06-26.html",
-      "sha256": "2d9e58778b968f6647d2dd55a69a138ae1c255d1e833dd64e5cab2077cb4d07e"
+      "sha256": "d914db24f1cb242afd501ddf5d74340018284873d8a3e5f5bc3710a62e3c8759"
     },
     {
       "path": "posts/2026-06-29.html",
-      "sha256": "b7ec013d97680f6b6a359260ae584a840ec37ad803397a4703120bb00a489d0c"
+      "sha256": "f2fbc3c863ccb9edc1963d417724af6c221186f0099159344c86b821710a1704"
     },
     {
       "path": "posts/2026-06-30.html",
-      "sha256": "7e453a34086f0f1f9490d3326315a060cd5f544e3f07a97f9d301a7a151267e1"
+      "sha256": "f8d17f6fb1fea17bae65c943cbaeb4276fa032198e12dd58711fb8c9f288bbc7"
     },
     {
       "path": "posts/2026-07-01.html",
-      "sha256": "8f37c7cfc52df665743e83316df92ce4f11071b7c439a13f9545e6767b13d073"
+      "sha256": "415f1597d1a229b0dc462a471d10010e5f1f6e7470818c0c60fd87733860fc1e"
     },
     {
       "path": "posts/2026-07-05.html",
-      "sha256": "0c08ba284a6e070aee62002c200214e778582411a508f2ddccfe2a9b01c8aa12"
+      "sha256": "8c72863f193c32e41f66c70531fe825b346878cf5f8e40feceb2cf495388a045"
     },
     {
       "path": "posts/2026-07-07.html",
-      "sha256": "495dbdf66fb8337391b28b9f19702a6964a96244bd494e7a8b257913dab52add"
+      "sha256": "cf10fcb45c25f80e168e893d41478a52992a92118c4ac30fe778035a0ba94f05"
     },
     {
       "path": "posts/2026-07-08.html",
-      "sha256": "5d90920ffab303e173f34df2f0b74eb95fdee3f308d4a7fe8756ed60f3b61ff9"
+      "sha256": "521582a214e17f693a4fbecbeaa750bc278281401d2db6305650f66ad379d1d7"
     },
     {
       "path": "posts/2026-07-10.html",
-      "sha256": "ff2c9dcdd63f4102b027ec65c688bdcdcbe97dbd3082e41d3048729dde812a36"
+      "sha256": "5706630d3051d3f674706749e8c4c1f5e92663d49b6d82636f37a0167d3e7576"
     },
     {
       "path": "posts/2026-07-13.html",
-      "sha256": "cdbc426a6cfc740e42c852cffbc3ca616b5e80d4c217c93aa751372a9df1a77b"
+      "sha256": "d49d9a41286232216b5513c126e9c7d9e84a19d71d92575c4a0993464607c06a"
     },
     {
       "path": "posts/2026-07-14.html",
-      "sha256": "f31a70c0a4c2e37a36004fda0fce5d937f84d0738785f4bec2749697cf1826ed"
+      "sha256": "06526c4f841796802ff95bb2158eed0c773a39a5e1c2c55e7ba9da7a8bbf5fda"
     },
     {
       "path": "posts/2026-07-15.html",
-      "sha256": "284cf030b0db7c2e6405e3d77f47942c994052f7b1053ccdf285f4e22ac05355"
+      "sha256": "5079e43609ccb76b50a33213a16ea6b233df707f28c5770588d337ff3e17931f"
     },
     {
       "path": "posts/2026-07-16.html",
-      "sha256": "737680b7abf7e5ac899230a161920f7c8243a41c3957b71d12bd4a201eeca509"
+      "sha256": "5c6aabf62fbad070aba9d14d4ec1cab8a0f37c895bbade30bd7cb6cb3da75247"
     },
     {
       "path": "posts/2026-07-17.html",
-      "sha256": "d7ef233d9d1c0f671d93e8f2f7aa300d44383d1059f01ff0b763c6553bb98749"
+      "sha256": "e39bf2e52fe613541cc1d69fafe11dbe01a2f75193870cb3ee9d8c618bf565d4"
     },
     {
       "path": "posts/2026-07-20.html",
-      "sha256": "118a0ec4c832c4cee2a261f0766d6e63fd2fe480578c52e7eb6f5eb974a2adf9"
+      "sha256": "3fb94de7b5fcb521d7f807693ee997bebed06ada5b42dd4dc057545ce4f51375"
     },
     {
       "path": "posts/2026-07-21.html",
-      "sha256": "fb10d442ad8a05419e078ee3bda1dc2744565c6311a2e46896c2918b44a6ec3c"
+      "sha256": "c55f01b93d64e8254f317881b6b41ca24dcbaab75d118932e35caaa8dfa09957"
     },
     {
       "path": "posts/2026-07-22.html",
-      "sha256": "3faf308736b39fcf43910b1792725a6ce8d5d524d1845e01d14fe384fdcd103f"
+      "sha256": "4be9c75a6da73e746680a0229a522a95e3b73b304c2aa97e0796e3b7c98913f1"
     },
     {
       "path": "posts/2026-07-23.html",
-      "sha256": "90f85a0ba68790eb4c37ce4a5ff862575bb352b5aa8835095359690dec41d33a"
+      "sha256": "19eda897d5c032eee67b0c43263b1c5e8bd801b365b393f6cbe77a0d3d6eab6d"
     },
     {
       "path": "posts/2026-07-24.html",
-      "sha256": "1b40b211ce93cdb5235fac03ab660e8744dfa8139c4c672282de9ae3fb62bbda"
+      "sha256": "eec6d8c1af9c6d15de0999c1d5797f208206755a058e91af41fde9de6110d392"
     },
     {
       "path": "posts/2026-07-27.html",
-      "sha256": "e65a2099c3aaaec11bda37e5209b1583174f2b3b1653de549ba541b8ec3ea0a9"
+      "sha256": "de3ee91d771333f8aa0a2f9d78e72f4efe84dd78dba3ae8d704272247d38b363"
     },
     {
       "path": "posts/2026-07-28.html",
-      "sha256": "fc1513aa663fe3706ed8b45605e95f2df1ff02673e11300402281abb4288b70a"
+      "sha256": "427181dda725e9a5888dc15fec306c4a1e9e84c96fd24f185650f7038946bbff"
     },
     {
       "path": "posts/2026-07-29.html",
-      "sha256": "9c7a3c6524957d2333f05eba61c10899b74b26fb0db0def4001caa0f48d0f533"
+      "sha256": "da2add1523eb55650f83c1561cabc999ac434591814a047af50d02a6610f53d9"
     },
     {
       "path": "posts/2026-07-30.html",
-      "sha256": "0330df72cfffa011972d034a32188d13487d59a830514199f744516059dd2cbb"
+      "sha256": "02f6de900c061e452e370a914fa412c27f98a347dbf73a0ace47b5e0a4ad601d"
     },
     {
       "path": "posts/2026-07-31.html",
-      "sha256": "fbd13d42b264e5478eda1882ba849bd7ee2ec4552900330e587463dc4136855f"
+      "sha256": "0d5f5d62189ddcfc61bf6e70d3bfd85cff765235dbb17313fc13acaf6185eaf0"
     },
     {
       "path": "posts/2026-08-03.html",
-      "sha256": "b2ad0ca0301787d18f05f3a7100901fa7102383ad5d8bb033fe95a2006092a0e"
+      "sha256": "25ed086ea139329f709c0e5c6ec93e573eb24373b3e4a7afceaed47b6ed930d6"
     },
     {
       "path": "posts/2026-08-04.html",
-      "sha256": "5475eb9200911396481b8cfb978cf7b74f915bca0126ba3d4ef248ac0d79203d"
+      "sha256": "4be8ef7ddca8e9804ce26aaf5f5946b5274dc16fa0e8efad6c5c3916b312eb9c"
     },
     {
       "path": "posts/2026-08-05.html",
-      "sha256": "cfeaba3e1c4d31da59f0b7e3f2e143947e2c52899d53a9f60d2edaf4d3d805a7"
+      "sha256": "3057672f8c8afcb8c84d093ac0bcef06dd2010e9d49d58552c8caea34e14a865"
     },
     {
       "path": "posts/2026-08-06.html",
-      "sha256": "b4703216dbcabc4b14d6c78c394f8f45b0b4ca954b6c028b04a5c9338ee2110c"
+      "sha256": "9dddc4a36c5e8484939e8620a8cb2fc38d0859946564eac59f10e90099e8c77e"
     },
     {
       "path": "posts/2026-08-07.html",
-      "sha256": "24ca50d714bf493e544bd60acd62f730f7456b4521638f47f314003f0f30e27f"
+      "sha256": "85e47515dfbaa1661f0e94373295d5aeffdecafb3a5b9394d7e68dd10606a362"
     },
     {
       "path": "posts/2026-08-10.html",
-      "sha256": "7f5da46b5566a36dd134932c9fb56ca8a90332ca52822c4405ea33eb6e6cfb21"
+      "sha256": "f0bbc38e5d71fddad20b25066d8ab864b27638806de7828c39584d04ab1fdcfb"
     },
     {
       "path": "posts/2026-08-11.html",
-      "sha256": "28318916b48fb21ac11c40d38f89226ff33ac4f421fb2b02640356116826a114"
+      "sha256": "9c45f07afe8ce9a96fc338b3383b2c6d58912add7d49d992ac306843649c31a9"
     },
     {
       "path": "posts/2026-08-12.html",
-      "sha256": "267c192628aab7ca07f584df2ed8bf4cb3b18c9949c243a101ffc8daa198dc7b"
+      "sha256": "ecf6eaa9fa76e98c6b7722e5a540488281ae0f0abdcd08649ed21cd193f59459"
     },
     {
       "path": "posts/2026-08-13.html",
-      "sha256": "5d8d9765f5629842ebbcb4137f4dbef28bf01bdb11120d1621ec7f03e206ba3c"
+      "sha256": "ace24c1689d876c516cc68bca9646285c048adca5b216b3cae3a0053585f083a"
     },
     {
       "path": "posts/2026-08-14.html",
-      "sha256": "0eef838bd596241826a19937a271c9c5c72fa948c2aa75155baab26b9d3ec23b"
+      "sha256": "efd49d37480b33939a4cc28a3f6993dcea9b77ba641ac5d55b932e0bcbde0853"
     },
     {
       "path": "posts/2026-08-17.html",
-      "sha256": "3605a32c73f65f41a6dee1732c7e4ca1e32c4f738e16982f2ee4ddbc8d888f58"
+      "sha256": "14b9373ed517b15632337b7f8fa4725151af41b5cc750570bc159acdb511bcb2"
     },
     {
       "path": "posts/2026-08-18.html",
-      "sha256": "ec922465548486b8e8afd29eec9eb7714f4efb9d90d27a3f0dbc4a5033909cd9"
+      "sha256": "abaa1b523fdb2800bf4325db8f9f10e0b4cc23756fd2b88e05dde411bc1e2a84"
     },
     {
       "path": "posts/2026-08-19.html",
-      "sha256": "1181441b45f47869338199cddf958f5dfe9dd45c984305bc772a1d2d958c034f"
+      "sha256": "8f9c567cca2d60c014608b5b47cfe93896ffbdb2f5bfb9e7b606c91c2e3d1050"
     },
     {
       "path": "posts/2026-08-20.html",
-      "sha256": "680004f610623051de31801d2651a9243142940c1ef8c8292eec3ba8fbba6cc6"
+      "sha256": "387cd1298bf5f51a37fbc5d72772d22115b1fc2316a7eb6fd4498172caefdcf9"
     },
     {
       "path": "posts/2026-08-21.html",
-      "sha256": "993cb7778972ff67095105afe85b42bae54f45ebd1ff7a31064720a3b2576b93"
+      "sha256": "59244ab7eac2a16565c35b51948ca0a763fde34f1bf0996589c7f056b7dffb58"
     },
     {
       "path": "posts/2026-08-24.html",
-      "sha256": "37d530aa9c335cd18a213b98736a15e6d5caf0f8a16b8dd9d37e678f3f412a09"
+      "sha256": "30fcb5896fac553d40bd3301b7610cdc5a57106d63115143124cc73c4d0b4588"
     },
     {
       "path": "posts/2026-08-25.html",
-      "sha256": "0d1b383a74ca7eb9e3c700661cd479d72c1eb40a9772c9b8701934d8fc1ca3d9"
+      "sha256": "22d7cd4de6fd124b861484db8ac222a3cbbc6519ced11655a6a1f72d9513d772"
     },
     {
       "path": "posts/2026-08-26.html",
-      "sha256": "e68c2161a3763e5defcb47fa5f38eb57a2a8c03803c2b442e6fd580d77307f59"
+      "sha256": "f65aa044866363ce743f5ae9802f0c579a8735fbeea7de29ae02cfd58b6c0363"
     },
     {
       "path": "posts/2026-08-27.html",
-      "sha256": "1c713e0d68abc59b499f92591ab2155e8662c55836a647e2b16b2ae4526ec9b7"
+      "sha256": "f5aaabed47a5655be8385b328e79e0106c2fcc2adaba0f44cee3865efdbbb564"
     },
     {
       "path": "posts/2026-08-28.html",
-      "sha256": "6b786f754fdd4dd49b1ca22836b34c259ac6fdc8bbc33e9278f7f6a4739dc32d"
+      "sha256": "a2d1ef95ed860458fed8c782b581fa0f155e6e28f60abc19e84f29ff6b3418bd"
     },
     {
       "path": "posts/2026-08-31.html",
-      "sha256": "98e8b433a1e55d25fb952cb16900d370e74b023d08f0c9a0cb5d5f64bf8f64fe"
+      "sha256": "28e7de816e8628f467a682a63cc2a797203630de9d4985b98781bc410d7846d8"
     },
     {
       "path": "posts/2026-09-01.html",
-      "sha256": "2d2205e3c8e9bef11d5038507fdba29b8ab31b4d81324f837ac707e19a9774d7"
+      "sha256": "abcedd78be175784285808c74d3d2d5927a443ec9bde2ebce46eabc766d926fc"
     },
     {
       "path": "posts/2026-09-02.html",
-      "sha256": "3f20cef3e0c1e91cf8a4d1a23fe5db3f51047ca9b63e2ed878ec00bb477de3ed"
+      "sha256": "f9bb87c8fbea44e17adaf0a44a27ab6b3919717f3771250481b2831597da3faa"
     },
     {
       "path": "posts/2026-09-03.html",
-      "sha256": "f6e7351c438f8531de2b89f1d4239042b62915cb90632765fffdc0cd4cec255f"
+      "sha256": "69e0c0620a2039cbf25107675b7322a288922c260f1ffd38647e0dfa085fdec7"
     },
     {
       "path": "posts/2026-09-04.html",
-      "sha256": "8c5b26286ba8da9c25c19595ca1bb2be0415b3c3a0858026666e0e2caa8d197c"
+      "sha256": "8a91e1ddf694b47329ae772b2c592ff6e67092e649c04b691d7077299c1acef8"
     },
     {
       "path": "posts/2026-09-08.html",
-      "sha256": "8142ff21a0af86f3c4741f09a1d9d434419e9fb8a53c6f7f881ad5373e33d506"
+      "sha256": "4b29d0a7a37c3a082abf02fe4cf65c600e9dfc351e849b8c917c13d4c117abe1"
     },
     {
       "path": "posts/2026-09-09.html",
-      "sha256": "8966e632f725c8c883e40b2b2dfd79718954240e86628abd8edb3cf403ecbeae"
+      "sha256": "4cf1099535abd2fe34086c5346b48c277af6c64fe926f98285d5e03fcb90cf21"
     },
     {
       "path": "posts/2026-09-10.html",
-      "sha256": "ffd184122fe29ace67e4a1061000018afff421c563226340eac3bd30dd4318f3"
+      "sha256": "af77f9dd37bab2fd8463463a69e5470a6960c20fa6513ee0024eb1e5b1e75845"
     },
     {
       "path": "posts/2026-09-11.html",
-      "sha256": "186d598fcf14526a2cc053f2824e187fff0a394e950df9b0c368f37513606849"
+      "sha256": "38d7f2218870506099e0344ed1e489c64e559c2b7c0f549a16398a0b8b198aa9"
     },
     {
       "path": "posts/2026-09-14.html",
-      "sha256": "b04d56fd467ee82f530417a30df89403f9d5f15fad9b8eccbb4d2043d6060f8e"
+      "sha256": "0f8553729a96d47efa2c77dc9894e5fc99e12c46009a0630a6962d73b74bffda"
     },
     {
       "path": "posts/2026-09-15.html",
-      "sha256": "0f0c8cb9867397d4cc157697d7f4be22abe69905223260d6d79c7636bdf2ec20"
+      "sha256": "84207fb9cea5d3371f99be68fdd984e3231442f2885deebc1c509469a4e80ace"
     },
     {
       "path": "posts/2026-09-16.html",
-      "sha256": "804dd401aeb7efa833844170fa614a30d96c9306b8aa6b58e4025eb8e0a78bff"
+      "sha256": "0a0c965d6a48ed66aad4733f139818146cbfa2b7338f898f37852041b0750190"
     },
     {
       "path": "posts/2026-09-17.html",
-      "sha256": "d13f90c49685cac48fc1280b02d03fc1b3a992098f9c7731c3dfc9452f3ae56b"
+      "sha256": "38890cac159eb29ae752c0c80040b1770cf3463c3d4b182926860c73de8186e8"
     },
     {
       "path": "posts/2026-09-18.html",
-      "sha256": "be52f2e71780343bcd2a674182e83399ebad03429d33e564d98c5bb2f28bced3"
+      "sha256": "22bc6907f6cb90da8c1f519605cbb802623a1d39c8ae1e3134e0cad43a514b97"
     },
     {
       "path": "posts/2026-09-21.html",
-      "sha256": "9462f73641fa1b77a78e6d83e1040e4aa89fabab3af6d063badada843cee7f8f"
+      "sha256": "2f6263a86080455eefcad1463661274c9e138d3919985fd1c2841be97482affb"
     },
     {
       "path": "posts/2026-09-22.html",
-      "sha256": "88ee2626e0f96c8e0030850aef24a119d6e0a1337e0aba647bb8ce34c2572050"
+      "sha256": "93f395ff53e63c4a2d700d353a0396408e00e15042ad63bca16f765ea8d69d4b"
     },
     {
       "path": "posts/2026-09-23.html",
-      "sha256": "0d06aea5ff4aac82272b42657c86bf851844c37f10fda9a892ae0a4b8d2ab7a9"
+      "sha256": "7b2adf86af46618ea72e838c402df9b201205e5e45cd211d7b98e3aa5ba23eba"
     },
     {
       "path": "posts/2026-09-24.html",
-      "sha256": "6811e5a73c5282552cba1924a114b456e03ff49c14e0a823f0131676e1ff1a12"
+      "sha256": "42beb8450d33ae09d8ca8e61e6b6e598caef2f8ad85f8c67b98773062f75d115"
     },
     {
       "path": "posts/2026-09-25.html",
-      "sha256": "17a9adaf08b0949cb448acfb8c014dac227da5cd85e22c38807d77d15eaabb59"
+      "sha256": "52b1de1d2ed52986a9a12988b4365797a0351c0a653a6b65deb0fcf1d63a6cd2"
     },
     {
       "path": "posts/2026-09-28.html",
-      "sha256": "4d5bcfce500599350bef1aa25ee367239216658afffdcea0ce94f0ad956dede6"
+      "sha256": "6d5905feaf88a4e824d28541fbb713a90aa14d2913ac92245767938fc70b754b"
     },
     {
       "path": "posts/2026-09-29.html",
-      "sha256": "563a71af94e7722705891f2da5c3c7beaa5844ba60b6b8e41e4aadcc5f5c9b5a"
+      "sha256": "96292a673953471f86200c1f5820136465ce0a37f2628ace4c8502dad8e61a6d"
     },
     {
       "path": "posts/2026-09-30.html",
-      "sha256": "96644114d0104ebc720a80230f24dd0ad1c1ddc0258a7d7af3ad6005962d8479"
+      "sha256": "acd6d6eb6ecf6fdc7c57970a200e45532d77c033769ac95e08a78655e8248bb4"
     },
     {
       "path": "posts/2026-10-01.html",
-      "sha256": "52ab3436165c3f334923a8aa1cefb7a1417ef912542c85ec7826c79340a9539d"
+      "sha256": "2034a27d93860c28a722d2775e4d2afe2dd5ae6b63bf6b27c2d6b543e09b7c53"
     },
     {
       "path": "posts/2026-10-02.html",
-      "sha256": "ec03e324340eefc6e70984db7804a7da03f9839835fd811d4c1e2f8adf4ab196"
+      "sha256": "2d42563e6e54d812ecad8b4ade0b38c831b1c92e94c77c8d93717ea2f34ac924"
     },
     {
       "path": "posts/2026-10-06.html",
-      "sha256": "10a8537c9ba3ec3f293afa50b97e2621857c1ebb8d586f34c1f9c3acb8207c35"
+      "sha256": "85449678dd9177cf4ffb1179762c5d43613feff2f90a53ccd5502ad4ff5fea8e"
     },
     {
       "path": "posts/2026-10-08.html",
-      "sha256": "467ff95b7f1fb3927a8fadb6925ac9c7d4f781a17b0ea78bc2f04f322075a333"
+      "sha256": "4868f9d4a0f5c6bc1733e305a166387c6507be5a75534aae4d6439cf319159c6"
     },
     {
       "path": "posts/2026-10-09.html",
-      "sha256": "b7552e9259043ba125780c4afe0245ae7b6984b49305f5fc34a1da6056cf1f5f"
+      "sha256": "9a71acd7e742f8ec0e71dbb5e387d433b7e6ef49ede2c1f55b9fa97e7b7e407e"
     },
     {
       "path": "posts/2026-10-12.html",
-      "sha256": "9d9a4fa1186a0947633903931c8728d3e026c5dced3404d5a2ee0118cddf3932"
+      "sha256": "d2b91bf7b624b926f860e3756d67a9b993621910d183c83640408f84ccfb7a3b"
     },
     {
       "path": "posts/2026-11-03.html",
-      "sha256": "824186de73a8c7f90a03b03aa79a1e9c1ad326fa957852197628807d6db4d318"
+      "sha256": "f0192b47f194be82b55798cd2b955eb1154d5c8fe6bc890d383fe0c4bc96284a"
     },
     {
       "path": "posts/2026-11-04.html",
-      "sha256": "fd1a77ad1beef51fcc0c993b30bc3e70dd004acd8a975bd325473b30c03cfef2"
+      "sha256": "be05626bcb58301a8c7313c61f78cc519b0cfa0cba2558d6eb72d32c1655a061"
     },
     {
       "path": "posts/2026-11-10.html",
-      "sha256": "9dbd17a4c437eb32f63b072bd193dd04a2214121cd745753ce3eb087c60504e2"
+      "sha256": "33909682c49d1ecd2f695b27ec329fa4fad361b0ced2f9fbfa70c6981e8212d6"
     },
     {
       "path": "posts/2026-11-13.html",
-      "sha256": "58e86da99d69d4b4e3a293441bb029a0e8439b5ae7f331e3dee096dbb57cd9d5"
+      "sha256": "e3cc8fc033afa0f235d0b6f78532702cec3e025a56b85473290f0d7f5cc30f74"
     },
     {
       "path": "posts/2026-11-24.html",
-      "sha256": "7a237ba5bc5aa64775a1ce020c0cbea8b85ea1f7286d4bd51d6d65f439dc213f"
+      "sha256": "fd108837ee47b10805a9768faf132b807c49d3ba591b26635ee6ed00e9819493"
     },
     {
       "path": "posts/2026-11-30.html",
-      "sha256": "83717a89f71c19906dcd59fc456e39efa854f97e94dcdc01ecde4b65cb9e993e"
+      "sha256": "eaa0c3c427055d7887212501999e1a67ce0d754aabfd4f9464635202bcb0aa0e"
     },
     {
       "path": "posts/2026-12-01.html",
-      "sha256": "0e8eec58ec75adda05ea2e20af37b7e18b193f6c20bb22752b5bf723cf600f96"
+      "sha256": "ec0a90094a9993ed3dfdc729313f429bc4549dc7f8807a39722d74642b4f58f3"
+    },
+    {
+      "path": "posts/2026-12-14.html",
+      "sha256": "cae5d79b88d991c12094dd8094cf72145545ab38fa09fa61c8a2118113aea6f8"
     },
     {
       "path": "posts/index.html",
-      "sha256": "bfdccc24778ed70482c0a5da1c1bb6c44a2886e64ccfb01788eaa9e3e61f4e54"
+      "sha256": "d4f73b106f86ef8261eaad190088326cd68cfa853f0c92120dacb855da31c272"
     },
     {
       "path": "snapshots/2026-06-03.html",
-      "sha256": "3dcb317d18763ec48eb2dbb8db08eed1bb927dc375cfb0519aa3d54105e90f90"
+      "sha256": "35649509e058bd1144fc8e883238bafe93011694ad6ffa872405d8cc9ca4bf9e"
     },
     {
       "path": "snapshots/2026-06-04.html",
-      "sha256": "0dd526d692ac7cdbbefa212ace86f6589f35691d48b5e74f4afbb64ccf86312d"
+      "sha256": "dbfda31c48bf00d68d8cdecf3bb7baec6af8d7da91f87037a6079f46494cffe7"
     },
     {
       "path": "snapshots/2026-06-05.html",
-      "sha256": "19178cfb250da3527f250d05b6b13f8e71351f1bc074409b158375771dfbb285"
+      "sha256": "f776e360267ac02f719c15649b4c3e74050d60006628ac248909eaa72bb37cf3"
     },
     {
       "path": "snapshots/2026-06-08.html",
-      "sha256": "5e0900c6f292c8151671c87eb260ea50fe196c10d37970eabb1ed7000266c8b2"
+      "sha256": "2ee76a0366e8e09510ecc95e5616426b2f3953d460d8abab8cd132f64a2edb32"
     },
     {
       "path": "snapshots/2026-06-09.html",
-      "sha256": "025fd34b3d772d4f8ae0a617a9b744688344273dd588d29fda71bd0bdddbe9da"
+      "sha256": "719bb2c9b090d49713d07e3f371138beac61a396c7d7f7986f6831cd152db42a"
     },
     {
       "path": "snapshots/2026-06-10.html",
-      "sha256": "5be59b22e502c9e86efb64ec4f6d729a4617134f627551b7dbaf8a83891e05d8"
+      "sha256": "9a45aaf3e2a1e12dfa24a6ec0ab5f9a11f1e01efc6180c6a4227dc55d03195e0"
     },
     {
       "path": "snapshots/2026-06-11.html",
-      "sha256": "53906650ced0a16aadc6ca10d9fdf01c4e5d8f43c4c3698f209112e32bfcca04"
+      "sha256": "424fa5fb04364776589552a78889e36a53f25d84592311a3219658cb07587cf5"
     },
     {
       "path": "snapshots/2026-06-12.html",
-      "sha256": "acb42ef64729a67dcbbf01027bf480c450f80372d3dee325e650a9a7ff39538c"
+      "sha256": "830e0d28f7311d54e6572a7e77f488378de4669a9df4973bf7a69a9760e9fe78"
     },
     {
       "path": "snapshots/2026-06-15.html",
-      "sha256": "573487a062957bb138c17e5b7f9b357fc63a574d7ee67f0bc5a2c4c96f5345fd"
+      "sha256": "745e569f914ebd60c3b7031acfdae254f49626da929f20d91f67dc52bd68943e"
     },
     {
       "path": "snapshots/2026-06-16.html",
-      "sha256": "0d5d782dc7256ec1b7614916d9e280611d9484ce80614d60dc4b01c658b16c0b"
+      "sha256": "b3e5dfc0d5c979489d123ef6c9f776b864e7bf9bcb4afedbf62ec714526ded18"
     },
     {
       "path": "snapshots/2026-06-17.html",
-      "sha256": "8e02ad6e56fa6a5d67cea9a8b7044519faeb85910087fc4fb407f97f7eaa131f"
+      "sha256": "c758167ca924dc8dff2e0850abbc69937974ac6c9e1968c380367c8d06504d0e"
     },
     {
       "path": "snapshots/2026-06-19.html",
-      "sha256": "7812c30bab8b84660ab3c1140c43b0de7bdb37f515b4d5fc98aea0b79b2d6673"
+      "sha256": "f237ee315c1d3c1b727ba78aa8ea3a7e5507d23c9be9093fb69ff52eb35caeef"
     },
     {
       "path": "snapshots/2026-06-22.html",
-      "sha256": "dd0f29e01ca896cb9658bf437012b545188ca73223ea84d8c96809fa4400598d"
+      "sha256": "764c72e66acbc17b4c664c0b6d3ab7446e5a96ccc4fb1b79866873d8dcf36d66"
     },
     {
       "path": "snapshots/2026-06-23.html",
-      "sha256": "76420056883b3f6ef79ad8b5d24843b2208f96dc95f230062e0c25744b001c01"
+      "sha256": "7d378bc07cba49a56666bed6a67fa58b52e2d57e845fe2429726d97bcc0a1a87"
     },
     {
       "path": "snapshots/2026-06-24.html",
-      "sha256": "c8173086a1ecd9ce898696a33d31bea903474a34867decc149d7ae20ce98f9b7"
+      "sha256": "d5996103c3f2a73fb11b5d045a3ba78593094c0dbfd4a08e6adfc26d896a5014"
     },
     {
       "path": "snapshots/2026-06-25.html",
-      "sha256": "c24ed40f27645b8ebc5b4f1ed92cc5d7d85df2f97845048e36189b0c875af676"
+      "sha256": "a99d810c37afa18c89ad3de9d453f467ff0a6959fca00da17ef747ac7ec81b8e"
     },
     {
       "path": "snapshots/2026-06-26.html",
-      "sha256": "341709afb6974bcc76a10681f1c2037d94fa7a3c9f6e3b6179355594eedb9605"
+      "sha256": "cfe5a3083e913eacad10c18347ac23d6e964e5c3fd54a823a53ba603372a76dc"
     },
     {
       "path": "snapshots/2026-06-29.html",
-      "sha256": "1e1231cffbdb975bb01ae72b64b02d2622a4a4229f0a89b7b9e0ae77fe606fe5"
+      "sha256": "6cb4ebcb5acd1303ec771bc1839f796377b6078f0b4e089a3e7967be2411785b"
     },
     {
       "path": "snapshots/2026-06-30.html",
-      "sha256": "94c288449edb9358886173d4c023bdd40cd680933b87042e0539d9a86096bafe"
+      "sha256": "0cd91e0dadfcd1b922be1381e0b75e7635da757dff8662d016d7b6aa46b304dc"
     },
     {
       "path": "snapshots/2026-07-01.html",
-      "sha256": "93c607796f898675e45f930ee30bf82e9eaf0ae5499f5ff40522783cf88eff33"
+      "sha256": "1eb3d3b944a4357726bfcc11ae9f96cdcfb8539d4ed6eef95668646557f379f2"
     },
     {
       "path": "snapshots/2026-07-05.html",
-      "sha256": "e42f4e8c797114e6517c659975798fd9c7eb8dcc713a02be38aa40d940337887"
+      "sha256": "a6c8071584e021a94ac377650a6e1d68069b87af31719a90c3bd0e63ac3f3634"
     },
     {
       "path": "snapshots/2026-07-06.html",
-      "sha256": "aef9490587ff60a5a885d9db1d474f9f012baf11f71c5ffd7bb5e01e6eec4238"
+      "sha256": "97644d10c870b76ba75a938887c8d3b425d957aca5e07fac3f5c38c5edb02768"
     },
     {
       "path": "snapshots/2026-07-07.html",
-      "sha256": "615c070d81191d2aa99da82329ed399e1289ba111f445ba48657e3cce319f9ea"
+      "sha256": "ddeaedb0fd2befa5d47ab216955947651c6ee71afba4b3a4316f2b75c32f2c9b"
     },
     {
       "path": "snapshots/2026-07-08.html",
-      "sha256": "9c8b95e0bacf7260e8926d0f8fb19b688ebaaa1e0673c318b37cf85543da5ed0"
+      "sha256": "54949f197fe406fe3b7916e00fa38ed2a5c0079999d1365ca34aa6b71cb0d6af"
     },
     {
       "path": "snapshots/2026-07-10.html",
-      "sha256": "b72a83bb7aa9f57261726b1f3e708891c4971edfaa7668179b76fed11c44daaa"
+      "sha256": "86796d266b186b918502e49ac157e4b2ac605e20055d48b13e473e2517fb496e"
     },
     {
       "path": "snapshots/2026-07-13.html",
-      "sha256": "2e43789bf61e1dcbe86c5c38394e9ebeb65469542e10af21c77b3f8f5c9f3cd8"
+      "sha256": "1b3745ed3e806db1cf1c13cfb730bdb2fc2b5aac2cec4eb662760a34c8c8d645"
     },
     {
       "path": "snapshots/2026-07-14.html",
-      "sha256": "cf8afb721f44437213a3b3a19bbf915b483b4c22cac63042b1f0332209982109"
+      "sha256": "c70b809402f81736f845b16811cba82a4549d7ef613a06c0de4f2128b645a423"
     },
     {
       "path": "snapshots/2026-07-15.html",
-      "sha256": "73f14cfa3218a5a4abf79f041d73d201aa9030acd226c8884cbc6fd23930677a"
+      "sha256": "35c5edb90df00b81a463abc4a1759865aada6001d76e07dabffe37af64aff9b6"
     },
     {
       "path": "snapshots/2026-07-16.html",
-      "sha256": "92456609bf2a0b46fd5550af0bb0af5300ffed0e45404308a53274b543950578"
+      "sha256": "8d746e951146ea9cfc3c948cb4426e45afe493de66487c9aff0d7498ad444d5a"
     },
     {
       "path": "snapshots/2026-07-17.html",
-      "sha256": "3e3cbafa42c49259c4bcc2b1852846708eb6cbf84a3ab983c951bb707193c915"
+      "sha256": "6bebba40bd27497e5bff31f77826e59844f5a03d25a779ceb2b45d10f743eab1"
     },
     {
       "path": "snapshots/2026-07-20.html",
-      "sha256": "efd7f83791931d66f9f58c791676a619ffe138d759e8cfafeda7f9eae3588eae"
+      "sha256": "d5badde86254e24f5ea2a089e963b86292fd4d5a6d5ef2f8741a73aa9ccdc7e5"
     },
     {
       "path": "snapshots/2026-07-21.html",
-      "sha256": "dafa4c9fbc89de91e238a263241f765859c465226543a71ed16c2c1b7437ec46"
+      "sha256": "d58d651ac2ae6e792d4f42c94be8059158b1066f00324d50c4cd7963974b0ada"
     },
     {
       "path": "snapshots/2026-07-22.html",
-      "sha256": "6d0f8a87c16a828e3c5548d96da2e561200cfc12d8f4fa32e6213505775e3521"
+      "sha256": "311bd60d2971a5983e337fb0cf40752a8bac59844a6b48991d44e8bf0e275b32"
     },
     {
       "path": "snapshots/2026-07-23.html",
-      "sha256": "dbb3d6b0f67ce5663f515320354bae1320e21958faf19d409106be2b0103f2f2"
+      "sha256": "23f9cdbad52c4a5674b0b72219459d227b1709382133ce4c7e46f1d12ec20e35"
     },
     {
       "path": "snapshots/2026-07-24.html",
-      "sha256": "091ca4a7733db2890c2bc358afeee95c7fe293ae26f58b94188c67b50136f5ee"
+      "sha256": "12b3c408c78af8fd9df2c0ecef6f54143d445857c16ce4cad50cafd069373585"
     },
     {
       "path": "snapshots/2026-07-27.html",
-      "sha256": "632f7b164c5fa37f74f2e23ed00fc162c2d4f547c32751bff878fb0fcb7f1b2d"
+      "sha256": "abdf7d86200ad12ffe34fda0688c9edde24681b54a424a5ddaa3153388e4e617"
     },
     {
       "path": "snapshots/2026-07-28.html",
-      "sha256": "34cd3e217bfa76b6ad1482ded11ac27505cd191efd6f125e25d65475e66d0dde"
+      "sha256": "77ceb0a8b00a76a6b92039f92cf1dfe74de5ac537da81e2d77fafa915705436b"
     },
     {
       "path": "snapshots/2026-07-29.html",
-      "sha256": "acc6a8de47f17527dad1cbf05507dfd0bdf70c225b66c574e4b297c2894b659f"
+      "sha256": "30ac140cf11e3836af4cfc21607cf7724515fd62a36624e1ea2686aa27b62e1a"
     },
     {
       "path": "snapshots/2026-07-30.html",
-      "sha256": "9e058660c35b51a1abec4481a6cb7d1e6d68217cd9e6dc2a9dd4551c9376574f"
+      "sha256": "a21bf4731c94364de73552cead12fa7d2c03dc3459b72f3de92551e824a148e6"
     },
     {
       "path": "snapshots/2026-07-31.html",
-      "sha256": "f58fa57cbd0428681c087e451ed1a59f57353acc36e7eb1c09457aef57220246"
+      "sha256": "c62fca807eecbe1e2c1dd0837a1327ba9d84c03e973098880dc15060eba0ebb1"
     },
     {
       "path": "snapshots/2026-08-03.html",
-      "sha256": "47a22c89ca29334fb4a842410f59ef8b43f805eb220b7b90568dde1134a3cc4d"
+      "sha256": "81e84ecf7e427f6a91c075707cc96abe12668794387f0a470706cc261922651f"
     },
     {
       "path": "snapshots/2026-08-04.html",
-      "sha256": "8f95e347dca1158a602b4831045a245f7e6a73535b82fa699e360c905e5da0bd"
+      "sha256": "7d35d6e4819553d20f15898770789fc28edca46a7be362a2edc4f3749cd8b119"
     },
     {
       "path": "snapshots/2026-08-05.html",
-      "sha256": "fc2c86c4192deccfddb1ea12b9b0e58e5a1d795b45e3947241cc53fd4916a2af"
+      "sha256": "76a4f545b7ed250bae4548a7c072191fd28101a7de824324647b3d69dc67274e"
     },
     {
       "path": "snapshots/2026-08-06.html",
-      "sha256": "680537d87eb95ef27925d9d956b5ddc26a499a97f5b343006adec3566b9f11a5"
+      "sha256": "985a72c0d7a65240da78180d91c593ee109399ea257a60a7bcd7082676ba5ede"
     },
     {
       "path": "snapshots/2026-08-07.html",
-      "sha256": "0231a5ba665b09bc0699c4108494ca72ea29f6c5e3f67d9b99b3b35195e446e7"
+      "sha256": "462f9192e7076e852fff58f8a5d89ee7a402fb69776c4025bfeac1dc10d48c9e"
     },
     {
       "path": "snapshots/2026-08-10.html",
-      "sha256": "4b9e24102a754e2e3181be3a6170842d1ea642d8fdff955edb0aa9ebe8006b26"
+      "sha256": "876a3e25b6053812792a34360bd4b3e702957fd172689081404c302bcdf6573e"
     },
     {
       "path": "snapshots/2026-08-11.html",
-      "sha256": "462223ebbdaea4818b129cc301cb8a0a72df8448f69c99397394080ba0c93a71"
+      "sha256": "4fed3a2e7e57978f9aab9689f59e546d1c13c05fe23fe45e1ebd18977ae21d4b"
     },
     {
       "path": "snapshots/2026-08-12.html",
-      "sha256": "7c6ec4ac2a23e9d3eb95feb7ee6c9f1b25f37cb7fd02bf742bfa5a24f6643de5"
+      "sha256": "a9a416325d13d78a7897f897530c35f8d6cf7034ea9e2857097f0da2bfda6c2d"
     },
     {
       "path": "snapshots/2026-08-13.html",
-      "sha256": "5f3f616a7e4efdfc2758dc23dfcf64903d9ffcb1382b0d21775ac8d250ddb0b5"
+      "sha256": "042fde90abe9a05869660435476c0d699df521e94102dfb7c354ac61480f11fb"
     },
     {
       "path": "snapshots/2026-08-14.html",
-      "sha256": "cfd34821c519716e8de09a7b036c00938df74e5ae432bbd839efd8b9aeb1f89b"
+      "sha256": "de40d51cbfc68f8df27f1630a181b498ba36ee61164f5e0123218e32526aa225"
     },
     {
       "path": "snapshots/2026-08-17.html",
-      "sha256": "47c4a21c5cac2fddbbd8d469807e18776e82dd896e945289ad61d78d412583cc"
+      "sha256": "5e4716e670b42b01f10d9ce7f8aa7d99178f6eedc3d99b160b799ab9153f50e7"
     },
     {
       "path": "snapshots/2026-08-18.html",
-      "sha256": "98f9062f4fe4f373823da76e9a0687cad2d38e2d03e21c037cbc8afedeaf056c"
+      "sha256": "889e0cf44b5d2c109f0e365e49ec18a3a13ead0191311410837cbf3ff339e4f3"
     },
     {
       "path": "snapshots/2026-08-19.html",
-      "sha256": "88daa532e60bc39faeabc032c71fc9ce16ac0d724a05b60b3b620158a6d02ec7"
+      "sha256": "09c07a6dc51994eb686f9dda251421e785e3f44244a2681b18160c34e9705e02"
     },
     {
       "path": "snapshots/2026-08-20.html",
-      "sha256": "775aa47fe62758d2b0bddc8d9b18e79f7d897e893f59a33ae399170bbac3e9b4"
+      "sha256": "cd58abffcff6d26d42f2201d96c8c29a6938961dc3da31c3b72ffcb6e08a8435"
     },
     {
       "path": "snapshots/2026-08-21.html",
-      "sha256": "c6f7481974959834a671712925d267714f028e6f3003d89d4d844b987dd421d1"
+      "sha256": "7be0442e913dfb2b4775c1c3dc49244975a22baae0db17cd6532ca9a538ad1e1"
     },
     {
       "path": "snapshots/2026-08-24.html",
-      "sha256": "212028c51b5cd0242bfa6bf1edcae3f670299fc3fdd8be0d11523f306ad5a516"
+      "sha256": "4246d96200ffd74679f6a47f20d7a82637ca6460510a727daa1e6a9aefe3d43d"
     },
     {
       "path": "snapshots/2026-08-25.html",
-      "sha256": "4211be5301f9848875074b06e2a0922fde56dcc906270d5ea3277b60becf6843"
+      "sha256": "cf08a688281df8f2b51ff24123f65b50d0a8445963a31a10af826e854e19fb03"
     },
     {
       "path": "snapshots/2026-08-26.html",
-      "sha256": "6fc2e00f4a0d1a98445ccc5b9a37fe881e42be324ac1b8dad63eb6b394088275"
+      "sha256": "1ee232b84592129f3e34453a12d85df6eb67d6d365fac5e3ec831febf4906ddc"
     },
     {
       "path": "snapshots/2026-08-27.html",
-      "sha256": "ece82b2f3bc36cf2d846a38dd7ab4aef73563f0f043c333cd467a302c771a7dd"
+      "sha256": "d83bc7ab1fa7504e206370bb06cb2f1aab2b54026e757058a17e176680c23bab"
     },
     {
       "path": "snapshots/2026-08-28.html",
-      "sha256": "bc79ae02adf5f343695a53c0bdb7c1f2789b9f9ff9a91b4d7e66e5511d0c9948"
+      "sha256": "e5701dc35fc096be311794edc65123c94a6ad0635674330ad1c0a93d58b90b05"
     },
     {
       "path": "snapshots/2026-08-31.html",
-      "sha256": "dca454ba4155c30257d3bff0f754e6d7f8a1258476d4c21a55c3ebd6cb230d40"
+      "sha256": "a9c8a82bc6436b523a9c8fc32fb5a7c11dbe1f0d30a196e572ca26731b19c133"
     },
     {
       "path": "snapshots/2026-09-01.html",
-      "sha256": "383c30a7799e684a29124184170854cf271fee426adeb4017b324f74fcdc19ba"
+      "sha256": "a9c770f1e756d9257b7949517cf10a57a78f47a7f9e767673379252c3339037d"
     },
     {
       "path": "snapshots/2026-09-02.html",
-      "sha256": "94129ec065c820a11d0f5f2b260c960d061a5f8c3d24fd0ac4b97f160cfa9f89"
+      "sha256": "e43f2a2a2bd341a1c4bb886b707ab1357bd2140708d198ab3fc864d882ed0c7c"
     },
     {
       "path": "snapshots/2026-09-03.html",
-      "sha256": "f6d338b6b9e1cd19b5b2f6df65f632dbc896e0739140a98a1869fe03e3306067"
+      "sha256": "cfe206dc513f341d7698962a825fce6a825804ea8cb67d54be450b526d1981cf"
     },
     {
       "path": "snapshots/2026-09-04.html",
-      "sha256": "af31b80be8e3f94b2ddbb98732bcde72819205832c71477c93b5333dd3eaa752"
+      "sha256": "e3957b3b8749b61fbaab761145081d24736cd59b11fe985daa8b95aa1a7cbc40"
     },
     {
       "path": "snapshots/2026-09-08.html",
-      "sha256": "da931258711b8d8323a42beb456c1235ffeef3c32d86d2d5444cba859f928228"
+      "sha256": "f0b7bdb8c49cc88b536450ec9e1457e07aeedc9e31e9cac87486b859d7a0d71d"
     },
     {
       "path": "snapshots/2026-09-09.html",
-      "sha256": "c581274046c76e82b69310fd59185af427b10530c1923041860c217747c0b99f"
+      "sha256": "9c237e9bb5928db005be1f9c739b68f9951142d08da55fa13099bf74cb7b013d"
     },
     {
       "path": "snapshots/2026-09-10.html",
-      "sha256": "2491c59a389a85a228b4ccc9e88d47f80f1d7e4c0e36a69537b6f4c045bd73ff"
+      "sha256": "6b3f4be8295ca621cd9deb4ef8ef4b535c6fc02f09e6d1c1d8224682cb07785e"
     },
     {
       "path": "snapshots/2026-09-11.html",
-      "sha256": "ab6ab1d69d06521e346dee602bab95568d475943daaaee660d5fd9f8b2b95a92"
+      "sha256": "0991d748907b45f2ede0fbba8945c27025be685bf768c12250d6cb94af3a487c"
     },
     {
       "path": "snapshots/2026-09-14.html",
-      "sha256": "97a4779491045519e98a575774eb7d2a743c26637042bb0d17789c4d43c6645b"
+      "sha256": "1b5e43859c865bf4788ef29118332020c8aafcff5b75f3c5555cb89ba0a53e7f"
     },
     {
       "path": "snapshots/2026-09-16.html",
-      "sha256": "6719a675da32d6d81a912c9ad058b5cdd6b91b951dd593e8e289c5689e894468"
+      "sha256": "e91e6f6773b4ed15df0dc128c0e4a214df6f9d5539efdfc28ce5784ff86ae16d"
     },
     {
       "path": "snapshots/2026-09-17.html",
-      "sha256": "4ff5b25b65da72b4b62b520ed97131e8cdd5913320839aead2305fb76a11f23d"
+      "sha256": "078e09aa02443a5d72609694aab050d23b1488d555fb0c4f9ecb386571c549ff"
     },
     {
       "path": "snapshots/2026-09-18.html",
-      "sha256": "c3c202614a634ee475f38c8850384602295c0922acf4beabbdf0d3bdb6201ae7"
+      "sha256": "ba02a879d67b2750f9cc7dbe149de4c61d6f5166afe8fba95a93ace5b759d645"
     },
     {
       "path": "snapshots/2026-09-21.html",
-      "sha256": "c11d48d53074844af7594b4d7c7eca449754f8487d598e9edf11027a38aaafb4"
+      "sha256": "f837d7c22fef1871e7c6f2e178affd4915ba6352f30db3378609459ec50c58f6"
     },
     {
       "path": "snapshots/2026-09-22.html",
-      "sha256": "412c496f316217bcfe6e1503480358dddf838052d28f780f81af82cf03dd163e"
+      "sha256": "b61f2092f220d294315a861488c6334e36db486d212f6d65a9a77be15f23e048"
     },
     {
       "path": "snapshots/2026-09-23.html",
-      "sha256": "e51c40dbc560d97eb3acba10be7a94211870ff915b829c45b05c4b9c346e223a"
+      "sha256": "a5dae9d3d4b06af9f7ca900374a6c2114de0982a41511d50c6779355ec50e255"
     },
     {
       "path": "snapshots/2026-09-24.html",
-      "sha256": "2ac789090264e79d01dd6952fe6839f5dfe46eb4e7772e12b6eba3bb909a7bbc"
+      "sha256": "d28e5ed5f1f74fa0a3949ac7661feb673cb087618f51b14b262feea1ae78d601"
     },
     {
       "path": "snapshots/2026-09-25.html",
-      "sha256": "4f6555cf3e1154a08aed708ebb82e9b022226ab5636484c0fa093463257535c0"
+      "sha256": "26b6ec4200ba1b38c9268c3c525c7f5d91d98dc7f5568a83d5bf0ef662c74c3f"
     },
     {
       "path": "snapshots/2026-09-28.html",
-      "sha256": "edeb17e1bfc08f1aaa0e158f72f6e400eb35495945c2b28b6833ea64c3191989"
+      "sha256": "a336266fa17e904a469d6504ea65a3018d332ed3e9a3436d4343a8278dfa9878"
     },
     {
       "path": "snapshots/2026-09-29.html",
-      "sha256": "76430b551ca4be75610fae8bffc7c597bdbf6b0a76b49af6d3c754f312cf7785"
+      "sha256": "29e21abe70cad264bdfc0dd36e6627407d6d9bb3d492bd97f438a1cb4a873c6b"
     },
     {
       "path": "snapshots/2026-09-30.html",
-      "sha256": "57f623449a8d2213f1482ef3130b1ed01bcae7336cf979f346ad05ca3d1fb367"
+      "sha256": "4f83befdb5ed87d6d476e5cc55f7f5439a48b60d61d64d7024de8086f8ce1ecb"
     },
     {
       "path": "snapshots/2026-10-01.html",
-      "sha256": "66c6f4b712d5226f2a0c2d8a9c6a039599543f0ec60261057bf421fc651ecea0"
+      "sha256": "7bdcf59ee99769763d20d21abd38406febf3dcd82ef3b2f153a061dcbda3aa1b"
     },
     {
       "path": "snapshots/2026-10-02.html",
-      "sha256": "ec9986bd752de1739ddef88e1c83b36ae0b29cf6461c1371b96cb98ff106f1aa"
+      "sha256": "062dc11632f61b4abc895a05e93de79f1d1dae2b9e85e2c23e8113c33f5bbf77"
     },
     {
       "path": "snapshots/2026-10-06.html",
-      "sha256": "66f0d20d0b39b75df5e53d66c2ca875af7ac21dc10e76326f0643fc2835a4c2f"
+      "sha256": "f8eb8ec15e4fa1fdf30479f503c6f7ec781d9de00fda9dd57b29c81e2cd527fc"
     },
     {
       "path": "snapshots/2026-10-08.html",
-      "sha256": "03e1132b1dad5650745a0dcf20e6c20133eef61be9d42579d262e1e61bfaf4d6"
+      "sha256": "e2e43fb36a704956288c280ce13c17a27f3ae4214db2feae5f3abd15cad07166"
     },
     {
       "path": "snapshots/2026-10-09.html",
-      "sha256": "d31fd141b836d804e93b9ac3776fb74abf66631af25466a88962ccacea88cda0"
+      "sha256": "165600fa21151a4435b0390ac6adf4f99b04ac63431d6faa772b6c48f36c4d57"
     },
     {
       "path": "snapshots/2026-10-12.html",
-      "sha256": "8efbf1fcfa1ed67490ce0bbd262ec5db74564cf3186fc4af64413d50f525def5"
+      "sha256": "eeb195537516f6ce223afaf56253ded0213c09fa70c809c02907cd2ad2159824"
     },
     {
       "path": "snapshots/2026-11-03.html",
-      "sha256": "7419231a93bf06455aa4eb9773cb154197fdc367269a5e2b6d52cff57d9b4201"
+      "sha256": "e105f3baeb40f72ccd678d3481d7897de871087c0204d473c7b85d7ef73458c6"
     },
     {
       "path": "snapshots/2026-11-04.html",
-      "sha256": "74dbee591bcd7cd499f35e0a4fadec5ee2d221f2ebb60ebed2e64e6a341f974e"
+      "sha256": "61b7ac4a462527780aa6ef477b3d465da381e8c4b4217415d055374bc329d1a8"
     },
     {
       "path": "snapshots/2026-11-10.html",
-      "sha256": "4db0e6ab063049f3912e0f6ca7ff8a3d308a99086a319226cb3b9c85424d5ff0"
+      "sha256": "c435797506df18696c1956da34548f12bcc897e34d01a8a1cf2b2cc13fa329fd"
     },
     {
       "path": "snapshots/2026-11-13.html",
-      "sha256": "d306bc20bf5b79dc623b0ab6e8952e2bb34a6f1a533310fb75d8d69c40fefd4a"
+      "sha256": "e2b13e7ee87fb7586352e6a6b51b7660e500cddbd81477fcefdcc0b289d1f119"
     },
     {
       "path": "snapshots/2026-11-24.html",
-      "sha256": "c97cbe89d69212034dab52097b0b5b8401a5bfd7c84f42abd4182f79aed5512b"
+      "sha256": "0272b7471a10511cec902b9fe131ef3b59e36a338fb7e0c29e9aa1919494a4fb"
     },
     {
       "path": "snapshots/2026-11-30.html",
-      "sha256": "23a611b240fd1212c1ea8cf8cec488e64baf2a2f6198596938758acd3d0138f2"
+      "sha256": "e804d2f6bd6243f590e8d7235cc217c9d70d733393015ca183c1146bed81f31d"
     },
     {
       "path": "snapshots/2026-12-01.html",
-      "sha256": "bccb10528e377d3063d3ba8ef80ffe072013160a7972ed2a5152c944ea7fab94"
+      "sha256": "369238c2ee8fdebf11fc32cfe96aa83e7b666cdf50d7364c3bd2fc97e910132d"
+    },
+    {
+      "path": "snapshots/2026-12-14.html",
+      "sha256": "c4ad00daaf4ea6d955b96da28f137eaa687431019bac280dd1f188606d2085f7"
     },
     {
       "path": "snapshots/index.html",
-      "sha256": "d764b51d2151a51a4f142952c5c60c4632f8850d52b47cad3c6cadab65b4963c"
+      "sha256": "89cbcf57a89491a131451b5ab0b79e4383747b0d3ff3cb0e90d037a93f1b6ec7"
     }
   ],
   "profile": "market-desk",
