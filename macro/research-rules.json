@@ -2975,5 +2975,40 @@
       "Preserve canceled plans in a separate sample. Score a missed move without assigning a fill, a profit or a loss to the model.",
       "Do not infer a stopped trade's exit from the stop level. Include gaps, slippage and unknown outcomes; never retroactively reopen a lot after a reversal."
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "display_date": "Dated 2026-12-15",
+    "title": "Lower Yields Fail to Rescue the Chip Rally",
+    "href": "posts/2026-12-15.html",
+    "rules": [
+      "Record a failed rally only if price traded above the prior close, then closed below it. Compare next-day returns with ordinary down days.",
+      "Separate failures above the prior high from failures below it. Compare three-session maximum adverse moves.",
+      "Measure five-day SPY returns after declining ten-year yields and falling SMH relative strength. Match on starting volatility .",
+      "Compare TSLA closes below 352 with intraday breaches that recover. Track subsequent lows for five sessions without assuming a fill.",
+      "Test semiconductor leadership with equal-weight breadth as a control for a single large constituent.",
+      "Join policy changes by announcement time. Exclude earlier bars and measure the next two complete sessions.",
+      "Use only the latest available credit release at each decision. Keep revised values out of the original information set.",
+      "Compare ADM after a joint five-day rise in wheat and soybeans against wheat -only rebounds. Roll futures consistently.",
+      "Evaluate divergence clearance only after both daily and weekly bars close. Reject the filter if out-of-sample drawdowns do not improve after costs."
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "display_date": "Dated 2026-12-16",
+    "title": "A Rebound in Stocks Meets a Higher Cost of Cash",
+    "href": "posts/2026-12-16.html",
+    "rules": [
+      "Record the first QQQ pullback after a rebound. Compare five-day returns for higher lows versus a complete retracement.",
+      "Measure how often downside gaps close in the first hour. Separate gaps that hold from those that reverse before noon.",
+      "Track SMH and IWM relative to SPY at each close. Compare joint leadership with chip-only leadership over the next three sessions.",
+      "Use the publication time of each SOFR fixing. Count consecutive positive spreads over same-day reserve interest before assigning a funding regime.",
+      "Compare midmonth funding spikes with other sessions matched on settlement size. Exclude quarter-end observations in a second test.",
+      "Test whether a falling USDJPY predicts weaker technology breadth after Japanese policy decisions. Include meetings with no policy change.",
+      "Compare joint equity and bond withdrawals with equity-only outflows. Start the return window after the ICI release, not on the observation date.",
+      "Separate spot oil , nearby futures and inventory surprises. Reject the energy-shock interpretation if producer strength fades as inventories rise.",
+      "Test new watchlist entries only after recorded conditions are met. Keep canceled ideas in the sample and unknown fill dates out of realized returns.",
+      "Freeze thresholds before each walk-forward period. Reject a rule that adds no return after slippage or fails to reduce drawdown against its matched control."
+    ]
   }
 ]
