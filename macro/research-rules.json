@@ -3010,5 +3010,23 @@
       "Test new watchlist entries only after recorded conditions are met. Keep canceled ideas in the sample and unknown fill dates out of realized returns.",
       "Freeze thresholds before each walk-forward period. Reject a rule that adds no return after slippage or fails to reduce drawdown against its matched control."
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "display_date": "Dated 2026-12-17",
+    "title": "Micron Posts a Record, but the Chip Rally Faces a Test",
+    "href": "posts/2026-12-17.html",
+    "rules": [
+      "Use only earnings releases available at the decision time. Measure MU against its last regular close and again at the next open; never assume execution at a thin after-hours print.",
+      "Compare SMH relative to SPY one and five sessions after record revenue and a negative opening gap. Match on prior twenty-day sector returns.",
+      "Test VIX reversals around 20 against other declines of similar size. Require a close above the prior session high before classifying a reversal.",
+      "Record whether IWM and SMH both break Thursday's lows. Separate broad reversals from weakness confined to memory stocks.",
+      "Compare a falling USDJPY with semiconductor breadth around Japanese decisions. Use local announcement timestamps, not the US calendar date alone.",
+      "Measure next-session equity returns after SOFR premiums narrow but remain positive. Control for Treasury settlements and reporting dates.",
+      "Separate real- yield increases from inflation compensation. Compare growth against equal-weight equities over five trading days after each release.",
+      "Score UVIX against its futures benchmark and $ LABD against its biotech benchmark. Include daily reset effects, opening gaps and trading costs.",
+      "Treat overlapping NFLX setups as one exposure for portfolio drawdown analysis. Keep both Current read levels for separate entry tests.",
+      "Freeze the test definitions before each walk-forward window. Reject improvements that disappear after costs or rely on revised releases."
+    ]
   }
 ]
