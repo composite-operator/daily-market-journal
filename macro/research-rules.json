@@ -3028,5 +3028,23 @@
       "Treat overlapping NFLX setups as one exposure for portfolio drawdown analysis. Keep both Current read levels for separate entry tests.",
       "Freeze the test definitions before each walk-forward window. Reject improvements that disappear after costs or rely on revised releases."
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "display_date": "Dated 2026-12-18",
+    "title": "The Nasdaq Rallies in the Shadow of 5%",
+    "href": "posts/2026-12-18.html",
+    "rules": [
+      "When MU falls while the Nasdaq gains more than 1%, record how many SMH constituents close higher over the next three sessions. Compare with other up days.",
+      "After QQQ outperforms a rising IWM by at least 0.75 percentage points, separate catch-up led by rising small caps from convergence caused by falling large caps.",
+      "Compare five-session IWM returns when KRE and transports both confirm a rebound with returns when neither confirms it.",
+      "Track closes above a 5% 10-year yield separately from intraday touches. Compare the subsequent five-day returns of IGV and utilities.",
+      "Split nine-basis-point or larger daily yield increases by whether real rates explain more than half the move. Test gold returns in each group.",
+      "When the SOFR premium narrows and long yields rise, check the next available credit reading before labeling the move a funding shock.",
+      "Measure USDJPY changes from the Japanese policy release to the next US close. Test semiconductor breadth separately from the index return.",
+      "For oil supply disruptions, use the first public advisory time. Compare transport returns with those after similar crude moves without a reported disruption.",
+      "Score the paired NFLX ideas separately for entry accuracy but aggregate their maximum simultaneous loss as one underlying position.",
+      "Exclude carried levels with unresolved cancellations from new-entry statistics. Never substitute a saved mark for an undocumented exit."
+    ]
   }
 ]
