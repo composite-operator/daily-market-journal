@@ -3046,5 +3046,40 @@
       "Score the paired NFLX ideas separately for entry accuracy but aggregate their maximum simultaneous loss as one underlying position.",
       "Exclude carried levels with unresolved cancellations from new-entry statistics. Never substitute a saved mark for an undocumented exit."
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "display_date": "Dated 2026-12-21",
+    "title": "The Dow Stops Short of 50,000 as Memory Stocks Lag",
+    "href": "posts/2026-12-21.html",
+    "rules": [
+      "Compare five-day returns after four rising S&P 500 sessions with and without Russell 2000 leadership.",
+      "Separate the first Dow trade above 50,000 from a close above it and a successful next-day retest.",
+      "Record SMH relative to MAGS at the close and again after three sessions.",
+      "Flag a new SNDK low on a rising Nasdaq day and track the next MU low.",
+      "Measure VIX changes during index gains against its own prior five-session range.",
+      "Compare TLT rebounds under rising versus falling ten-year real yields .",
+      "Use the first tradable session after an export vote for ASML event returns.",
+      "Group alternative short entries by underlying before computing maximum exposure.",
+      "Exclude canceled pending ideas from realized stop counts and preserve the time of withdrawal."
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "display_date": "Dated 2026-12-22",
+    "title": "Chips Break the Rally as Oil and Real Yields Rise",
+    "href": "posts/2026-12-22.html",
+    "rules": [
+      "After a Nasdaq loss above 1% with the Dow within 0.1% of flat, test whether IWM holds the event low for three sessions.",
+      "Compare next-week SMH returns after export votes with returns after the first licensing notice. Keep event times separate.",
+      "Classify ten-year moves by the share attributable to real yields before comparing growth and value.",
+      "Record the three-month to ten-year yield difference alongside subsequent bond price drawdowns.",
+      "Test oil jumps above 3% against transport returns and energy relative strength over five sessions.",
+      "Require two consecutive increases in the secured funding premium before flagging a possible funding squeeze.",
+      "Score industrial longs as a group as well as individually to measure simultaneous stop risk.",
+      "Compare entries within 8% of stops with entries after a confirmed higher low, including gaps through stops.",
+      "Count a single model ID shown in two lists once. Do not infer a fill from a saved quote.",
+      "Exclude withdrawn setups from new entries until explicit reinstatement resolves the conflict."
+    ]
   }
 ]
