@@ -3081,5 +3081,23 @@
       "Count a single model ID shown in two lists once. Do not infer a fill from a saved quote.",
       "Exclude withdrawn setups from new entries until explicit reinstatement resolves the conflict."
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "display_date": "Dated 2026-12-23",
+    "title": "Chips Rebound, but the Dollar Keeps Its Grip",
+    "href": "posts/2026-12-23.html",
+    "rules": [
+      "Timestamp every data release. Join weekly flows to the release date, not the week they describe, and keep the original vintage.",
+      "After chip-led reversals, compare five-session equal-weight returns with and without small-cap confirmation on the next sector pullback.",
+      "Separate shortened sessions from ordinary trading days. Score breakouts at the next full close and again five sessions later.",
+      "Compare metals returns after a rising dollar and rising metals with those after a rising dollar and falling metals. Control for real- yield changes.",
+      "Test simultaneous stock and bond fund withdrawals against later drawdowns. Control for December tax selling and ETF issuance.",
+      "Compare the funding premium to the same-day reserve rate. Exclude quarter-end effects before calling an isolated spike a trend.",
+      "For conditional long setups, compare first touch with confirmed bullish divergence on both closed bars. Count missed rebounds as opportunity cost.",
+      "Compare withdrawal of a pending order with closure of a filled trade. A pending cancellation must never produce a realized return.",
+      "Use one identifier per model position. Group correlated miners, include gap losses and costs, and report maximum drawdown alongside returns.",
+      "Freeze levels before testing. Walk forward by quarter and reject a rule that loses its advantage after costs or depends on one event."
+    ]
   }
 ]
